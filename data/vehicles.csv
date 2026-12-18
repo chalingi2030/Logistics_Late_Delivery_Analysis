@@ -1,0 +1,31 @@
+vehicle_id,vehicle_type,capacity_kg,year_of_manufacture,last_service_date,fuel_type
+V001,Light Truck,3000,2023,2026-08-24,Diesel
+V002,Van,1000,2021,2026-06-05,Diesel
+V003,Light Truck,3000,2015,,Diesel
+V004,Light Truck,3000,2024,2026-09-03,Petrol
+V005,Motorbike,30,2016,2026-05-16,Diesel
+V006,Heavy Truck,10000,2014,2026-09-25,Diesel
+V007,Light Truck,3000,2023,2026-10-05,Diesel
+V008,Light Truck,3000,2015,2026-07-02,Diesel
+V009,Motorbike,30,2011,2026-07-12,Diesel
+V010,Van,1000,2017,2026-10-26,Diesel
+V011,Van,1000,2021,2026-05-30,Diesel
+V012,Heavy Truck,10000,2012,2026-10-14,Diesel
+V013,Light Truck,3000,2016,2026-06-05,Petrol
+V014,Light Truck,3000,2011,2026-11-24,Diesel
+V015,Van,1000,2020,2026-06-07,Diesel
+V016,Van,1000,2017,2026-06-09,Diesel
+V017,Van,1000,2014,2026-06-11,Diesel
+V018,Motorbike,30,2013,2026-07-06,Diesel
+V019,Light Truck,3000,2018,2026-08-16,Diesel
+V020,Light Truck,3000,2020,2026-06-27,Petrol
+V021,Light Truck,3000,2024,2026-09-27,Diesel
+V022,Van,1000,2016,2026-06-11,Diesel
+V023,Heavy Truck,10000,2012,2026-07-29,Petrol
+V024,Heavy Truck,10000,2022,2026-08-19,Diesel
+V025,Light Truck,3000,2019,2026-08-09,Diesel
+V026,Van,1000,2020,2026-07-26,Diesel
+V027,Van,1000,2011,,Petrol
+V028,Motorbike,30,2014,2026-10-26,Diesel
+V029,Motorbike,30,2021,2026-10-04,Diesel
+V030,Light Truck,3000,2022,2026-11-01,Diesel

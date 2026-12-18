@@ -1,0 +1,14 @@
+route_id,origin_hub,destination_town,distance_km,congestion_prone
+R01,Nairobi,Nairobi (Intra-city),18,1
+R02,Nairobi,Thika,45,1
+R03,Nairobi,Machakos,65,0
+R04,Nairobi,Nakuru,160,1
+R05,Nairobi,Nyeri,155,0
+R06,Nairobi,Meru,225,0
+R07,Nairobi,Eldoret,310,0
+R08,Nairobi,Kisumu,350,1
+R09,Nairobi,Garissa,370,0
+R10,Nairobi,Kitale,380,0
+R11,Nairobi,Mombasa,480,1
+R12,Nakuru,Kisumu,190,0
+R13,Mombasa,Malindi,120,0

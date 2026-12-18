@@ -1,0 +1,2365 @@
+incident_id,shipment_id,delay_reason,reported_by,delay_hours_reported
+INC00001,SH000004,Driver shortage,Customer,8.4
+INC00002,SH000005,Traffic congestion,Driver,10.8
+INC00003,SH000021,Traffic congestion,Driver,8.6
+INC00004,SH000025,Vehicle breakdown,Driver,3.8
+INC00005,SH000030,Traffic congestion,Customer,3.6
+INC00006,SH000034,Traffic congestion,Driver,6.7
+INC00007,SH000041,Traffic congestion,Customer,15.8
+INC00008,SH000042,Traffic congestion,Dispatcher,9.8
+INC00009,SH000048,Vehicle breakdown,Driver,11.7
+INC00010,SH000053,Bad weather,Driver,9.2
+INC00011,SH000065,Bad weather,Dispatcher,18.3
+INC00012,SH000066,Customer unavailable,Dispatcher,1.0
+INC00013,SH000071,Vehicle breakdown,Customer,5.5
+INC00014,SH000075,Vehicle breakdown,Driver,6.4
+INC00015,SH000079,Traffic congestion,Customer,2.6
+INC00016,SH000083,Bad weather,Customer,1.2
+INC00017,SH000092,Vehicle breakdown,Driver,1.1
+INC00018,SH000100,Customer unavailable,Dispatcher,3.9
+INC00019,SH000106,Vehicle breakdown,Customer,7.3
+INC00020,SH000111,Loading delay at depot,Customer,3.3
+INC00021,SH000112,Vehicle breakdown,Customer,6.6
+INC00022,SH000115,Loading delay at depot,Dispatcher,8.0
+INC00023,SH000128,Road closure / accident,Dispatcher,11.1
+INC00024,SH000131,Traffic congestion,Dispatcher,7.6
+INC00025,SH000133,Traffic congestion,Customer,12.5
+INC00026,SH000135,Driver shortage,Driver,8.7
+INC00027,SH000160,Vehicle breakdown,Driver,2.3
+INC00028,SH000170,Loading delay at depot,Driver,19.1
+INC00029,SH000181,Vehicle breakdown,Driver,3.9
+INC00030,SH000186,Bad weather,Driver,4.1
+INC00031,SH000192,Customer unavailable,Dispatcher,5.9
+INC00032,SH000198,Traffic congestion,Driver,3.4
+INC00033,SH000200,Vehicle breakdown,Dispatcher,6.4
+INC00034,SH000203,Traffic congestion,Driver,11.3
+INC00035,SH000205,Traffic congestion,Dispatcher,4.2
+INC00036,SH000209,Road closure / accident,Dispatcher,13.9
+INC00037,SH000218,Bad weather,Driver,5.4
+INC00038,SH000225,Traffic congestion,Dispatcher,14.9
+INC00039,SH000228,Vehicle breakdown,Customer,10.4
+INC00040,SH000230,Traffic congestion,Customer,5.8
+INC00041,SH000254,Road closure / accident,Dispatcher,2.6
+INC00042,SH000259,Road closure / accident,Dispatcher,1.3
+INC00043,SH000261,Customer unavailable,Customer,5.3
+INC00044,SH000273,Bad weather,Driver,7.0
+INC00045,SH000282,Traffic congestion,Customer,7.1
+INC00046,SH000283,Loading delay at depot,Driver,3.4
+INC00047,SH000286,Traffic congestion,Driver,4.0
+INC00048,SH000299,Vehicle breakdown,Customer,3.9
+INC00049,SH000324,Bad weather,Driver,5.2
+INC00050,SH000351,Traffic congestion,Driver,4.8
+INC00051,SH000353,Traffic congestion,Dispatcher,8.6
+INC00052,SH000386,Loading delay at depot,Customer,7.0
+INC00053,SH000393,Traffic congestion,Dispatcher,3.6
+INC00054,SH000401,Loading delay at depot,Driver,12.7
+INC00055,SH000407,Traffic congestion,Driver,1.1
+INC00056,SH000410,Vehicle breakdown,Customer,6.9
+INC00057,SH000425,Traffic congestion,Driver,8.8
+INC00058,SH000427,Traffic congestion,Dispatcher,8.8
+INC00059,SH000434,Traffic congestion,Dispatcher,1.2
+INC00060,SH000444,Bad weather,Driver,5.3
+INC00061,SH000447,Traffic congestion,Dispatcher,4.8
+INC00062,SH000459,Vehicle breakdown,Driver,1.4
+INC00063,SH000464,Traffic congestion,Customer,11.0
+INC00064,SH000465,Vehicle breakdown,Driver,1.1
+INC00065,SH000467,Vehicle breakdown,Driver,5.0
+INC00066,SH000476,Vehicle breakdown,Customer,3.7
+INC00067,SH000486,Bad weather,Driver,13.2
+INC00068,SH000487,Customer unavailable,Driver,4.5
+INC00069,SH000491,Driver shortage,Dispatcher,14.9
+INC00070,SH000499,Bad weather,Driver,2.5
+INC00071,SH000500,Traffic congestion,Driver,5.0
+INC00072,SH000503,Bad weather,Dispatcher,8.5
+INC00073,SH000507,Traffic congestion,Driver,6.1
+INC00074,SH000512,Vehicle breakdown,Driver,5.2
+INC00075,SH000538,Vehicle breakdown,Dispatcher,2.5
+INC00076,SH000543,Traffic congestion,Driver,4.8
+INC00077,SH000547,Traffic congestion,Dispatcher,2.0
+INC00078,SH000552,Vehicle breakdown,Driver,19.9
+INC00079,SH000553,Traffic congestion,Dispatcher,2.8
+INC00080,SH000562,Traffic congestion,Driver,12.6
+INC00081,SH000571,Road closure / accident,Customer,1.6
+INC00082,SH000573,Traffic congestion,Dispatcher,2.9
+INC00083,SH000580,Bad weather,Dispatcher,2.0
+INC00084,SH000589,Customer unavailable,Customer,3.2
+INC00085,SH000592,Driver shortage,Driver,15.7
+INC00086,SH000596,Loading delay at depot,Dispatcher,2.6
+INC00087,SH000602,Traffic congestion,Dispatcher,0.8
+INC00088,SH000604,Bad weather,Driver,4.9
+INC00089,SH000605,Customer unavailable,Driver,5.0
+INC00090,SH000608,Customer unavailable,Customer,2.6
+INC00091,SH000616,Vehicle breakdown,Dispatcher,4.5
+INC00092,SH000618,Customer unavailable,Dispatcher,6.4
+INC00093,SH000621,Traffic congestion,Dispatcher,10.8
+INC00094,SH000630,Loading delay at depot,Driver,11.5
+INC00095,SH000634,Customer unavailable,Dispatcher,1.5
+INC00096,SH000648,Traffic congestion,Driver,3.1
+INC00097,SH000654,Traffic congestion,Driver,0.7
+INC00098,SH000660,Driver shortage,Driver,8.9
+INC00099,SH000661,Customer unavailable,Dispatcher,8.8
+INC00100,SH000673,Traffic congestion,Driver,5.8
+INC00101,SH000679,Traffic congestion,Driver,9.5
+INC00102,SH000692,Traffic congestion,Dispatcher,1.3
+INC00103,SH000693,Traffic congestion,Driver,4.0
+INC00104,SH000697,Traffic congestion,Driver,2.0
+INC00105,SH000698,Traffic congestion,Dispatcher,1.0
+INC00106,SH000706,Road closure / accident,Driver,4.1
+INC00107,SH000708,Traffic congestion,Driver,5.8
+INC00108,SH000715,Traffic congestion,Driver,9.7
+INC00109,SH000717,Vehicle breakdown,Dispatcher,6.7
+INC00110,SH000720,Vehicle breakdown,Dispatcher,5.4
+INC00111,SH000728,Vehicle breakdown,Dispatcher,4.3
+INC00112,SH000741,Road closure / accident,Dispatcher,7.4
+INC00113,SH000747,Customer unavailable,Customer,2.5
+INC00114,SH000760,Vehicle breakdown,Dispatcher,6.8
+INC00115,SH000765,Vehicle breakdown,Dispatcher,9.6
+INC00116,SH000766,Road closure / accident,Dispatcher,3.9
+INC00117,SH000780,Traffic congestion,Dispatcher,7.0
+INC00118,SH000782,Loading delay at depot,Dispatcher,3.0
+INC00119,SH000788,Road closure / accident,Dispatcher,8.4
+INC00120,SH000790,Driver shortage,Dispatcher,5.0
+INC00121,SH000791,Traffic congestion,Customer,16.4
+INC00122,SH000794,Traffic congestion,Customer,0.5
+INC00123,SH000799,Road closure / accident,Dispatcher,5.6
+INC00124,SH000803,Road closure / accident,Customer,12.3
+INC00125,SH000810,Traffic congestion,Dispatcher,1.8
+INC00126,SH000812,Bad weather,Driver,5.5
+INC00127,SH000817,Vehicle breakdown,Dispatcher,3.1
+INC00128,SH000822,Vehicle breakdown,Dispatcher,7.2
+INC00129,SH000857,Bad weather,Driver,2.4
+INC00130,SH000862,Vehicle breakdown,Dispatcher,3.0
+INC00131,SH000872,Driver shortage,Driver,6.1
+INC00132,SH000882,Loading delay at depot,Dispatcher,9.3
+INC00133,SH000883,Traffic congestion,Dispatcher,1.7
+INC00134,SH000890,Loading delay at depot,Driver,14.2
+INC00135,SH000891,Road closure / accident,Driver,14.7
+INC00136,SH000892,Traffic congestion,Dispatcher,1.6
+INC00137,SH000896,Vehicle breakdown,Dispatcher,6.0
+INC00138,SH000897,Traffic congestion,Driver,8.9
+INC00139,SH000907,Road closure / accident,Driver,6.3
+INC00140,SH000913,Traffic congestion,Driver,4.3
+INC00141,SH000914,Traffic congestion,Dispatcher,8.4
+INC00142,SH000924,Driver shortage,Driver,1.9
+INC00143,SH000938,Vehicle breakdown,Dispatcher,1.1
+INC00144,SH000940,Traffic congestion,Dispatcher,1.6
+INC00145,SH000941,Traffic congestion,Driver,4.6
+INC00146,SH000944,Traffic congestion,Driver,3.6
+INC00147,SH000952,Driver shortage,Driver,5.7
+INC00148,SH000966,Bad weather,Customer,4.9
+INC00149,SH000977,Vehicle breakdown,Driver,4.3
+INC00150,SH000990,Traffic congestion,Driver,11.7
+INC00151,SH000996,Bad weather,Dispatcher,5.4
+INC00152,SH000999,Loading delay at depot,Driver,4.8
+INC00153,SH001006,Vehicle breakdown,Customer,19.5
+INC00154,SH001008,Customer unavailable,Customer,14.4
+INC00155,SH001012,Vehicle breakdown,Dispatcher,2.2
+INC00156,SH001013,Traffic congestion,Dispatcher,4.7
+INC00157,SH001028,Traffic congestion,Driver,1.6
+INC00158,SH001030,Customer unavailable,Driver,2.9
+INC00159,SH001034,Traffic congestion,Driver,5.7
+INC00160,SH001037,Road closure / accident,Driver,1.2
+INC00161,SH001052,Vehicle breakdown,Customer,8.3
+INC00162,SH001053,Vehicle breakdown,Customer,6.4
+INC00163,SH001059,Road closure / accident,Driver,13.2
+INC00164,SH001072,Vehicle breakdown,Driver,2.7
+INC00165,SH001075,Loading delay at depot,Dispatcher,7.3
+INC00166,SH001089,Traffic congestion,Driver,1.4
+INC00167,SH001090,Customer unavailable,Customer,0.5
+INC00168,SH001096,Customer unavailable,Driver,6.6
+INC00169,SH001097,Loading delay at depot,Driver,7.4
+INC00170,SH001099,Bad weather,Driver,14.4
+INC00171,SH001100,Vehicle breakdown,Dispatcher,6.4
+INC00172,SH001116,Traffic congestion,Driver,3.4
+INC00173,SH001122,Traffic congestion,Driver,7.7
+INC00174,SH001133,Vehicle breakdown,Driver,6.2
+INC00175,SH001135,Loading delay at depot,Driver,11.8
+INC00176,SH001140,Customer unavailable,Dispatcher,1.0
+INC00177,SH001166,Traffic congestion,Dispatcher,2.8
+INC00178,SH001168,Loading delay at depot,Driver,3.0
+INC00179,SH001174,Traffic congestion,Dispatcher,4.1
+INC00180,SH001176,Traffic congestion,Dispatcher,3.7
+INC00181,SH001180,Traffic congestion,Driver,2.5
+INC00182,SH001181,Loading delay at depot,Customer,3.7
+INC00183,SH001184,Road closure / accident,Dispatcher,19.5
+INC00184,SH001188,Vehicle breakdown,Driver,2.2
+INC00185,SH001196,Driver shortage,Driver,1.4
+INC00186,SH001203,Traffic congestion,Driver,2.8
+INC00187,SH001218,Road closure / accident,Driver,6.2
+INC00188,SH001219,Bad weather,Driver,4.5
+INC00189,SH001220,Traffic congestion,Driver,9.8
+INC00190,SH001226,Traffic congestion,Dispatcher,6.5
+INC00191,SH001228,Customer unavailable,Customer,1.3
+INC00192,SH001231,Traffic congestion,Driver,2.2
+INC00193,SH001234,Loading delay at depot,Customer,3.5
+INC00194,SH001235,Traffic congestion,Dispatcher,1.0
+INC00195,SH001246,Traffic congestion,Driver,5.4
+INC00196,SH001248,Traffic congestion,Dispatcher,0.6
+INC00197,SH001256,Bad weather,Driver,3.0
+INC00198,SH001261,Driver shortage,Driver,4.3
+INC00199,SH001263,Traffic congestion,Dispatcher,0.5
+INC00200,SH001268,Loading delay at depot,Dispatcher,4.1
+INC00201,SH001272,Traffic congestion,Dispatcher,4.0
+INC00202,SH001277,Traffic congestion,Driver,19.4
+INC00203,SH001280,Bad weather,Driver,3.7
+INC00204,SH001281,Bad weather,Driver,3.1
+INC00205,SH001284,Traffic congestion,Dispatcher,13.5
+INC00206,SH001295,Vehicle breakdown,Driver,4.3
+INC00207,SH001298,Traffic congestion,Dispatcher,2.4
+INC00208,SH001302,Customer unavailable,Customer,0.7
+INC00209,SH001304,Customer unavailable,Driver,5.3
+INC00210,SH001305,Loading delay at depot,Driver,12.3
+INC00211,SH001311,Vehicle breakdown,Dispatcher,5.3
+INC00212,SH001312,Bad weather,Dispatcher,17.0
+INC00213,SH001314,Bad weather,Driver,3.6
+INC00214,SH001325,Vehicle breakdown,Dispatcher,9.9
+INC00215,SH001334,Bad weather,Customer,5.8
+INC00216,SH001335,Vehicle breakdown,Dispatcher,1.9
+INC00217,SH001339,Driver shortage,Dispatcher,5.6
+INC00218,SH001340,Vehicle breakdown,Driver,2.7
+INC00219,SH001344,Traffic congestion,Dispatcher,1.5
+INC00220,SH001351,Customer unavailable,Dispatcher,3.2
+INC00221,SH001352,Traffic congestion,Driver,0.9
+INC00222,SH001354,Vehicle breakdown,Dispatcher,3.8
+INC00223,SH001358,Traffic congestion,Driver,5.1
+INC00224,SH001359,Traffic congestion,Driver,11.1
+INC00225,SH001362,Driver shortage,Driver,5.6
+INC00226,SH001364,Bad weather,Driver,5.6
+INC00227,SH001367,Traffic congestion,Driver,12.6
+INC00228,SH001375,Loading delay at depot,Driver,4.2
+INC00229,SH001377,Traffic congestion,Customer,5.0
+INC00230,SH001396,Traffic congestion,Driver,2.7
+INC00231,SH001402,Bad weather,Customer,1.4
+INC00232,SH001416,Traffic congestion,Driver,6.6
+INC00233,SH001418,Bad weather,Dispatcher,7.8
+INC00234,SH001421,Traffic congestion,Driver,3.1
+INC00235,SH001422,Road closure / accident,Dispatcher,4.3
+INC00236,SH001424,Vehicle breakdown,Driver,8.4
+INC00237,SH001433,Bad weather,Dispatcher,9.2
+INC00238,SH001434,Traffic congestion,Driver,4.9
+INC00239,SH001440,Bad weather,Driver,3.2
+INC00240,SH001446,Bad weather,Dispatcher,3.6
+INC00241,SH001471,Road closure / accident,Dispatcher,6.5
+INC00242,SH001480,Bad weather,Dispatcher,4.8
+INC00243,SH001483,Traffic congestion,Driver,0.9
+INC00244,SH001485,Customer unavailable,Customer,8.9
+INC00245,SH001496,Traffic congestion,Driver,5.2
+INC00246,SH001500,Vehicle breakdown,Dispatcher,5.6
+INC00247,SH001503,Traffic congestion,Dispatcher,3.3
+INC00248,SH001522,Road closure / accident,Customer,5.5
+INC00249,SH001528,Traffic congestion,Driver,5.3
+INC00250,SH001530,Traffic congestion,Dispatcher,12.3
+INC00251,SH001533,Traffic congestion,Driver,9.2
+INC00252,SH001544,Traffic congestion,Driver,6.4
+INC00253,SH001547,Traffic congestion,Driver,2.9
+INC00254,SH001549,Loading delay at depot,Driver,3.5
+INC00255,SH001553,Traffic congestion,Dispatcher,6.5
+INC00256,SH001561,Loading delay at depot,Dispatcher,8.1
+INC00257,SH001563,Bad weather,Dispatcher,7.4
+INC00258,SH001577,Vehicle breakdown,Driver,0.5
+INC00259,SH001597,Road closure / accident,Dispatcher,5.5
+INC00260,SH001604,Customer unavailable,Driver,6.4
+INC00261,SH001607,Loading delay at depot,Driver,3.3
+INC00262,SH001608,Vehicle breakdown,Driver,7.6
+INC00263,SH001609,Traffic congestion,Customer,2.9
+INC00264,SH001614,Traffic congestion,Driver,7.4
+INC00265,SH001615,Road closure / accident,Driver,2.7
+INC00266,SH001624,Traffic congestion,Dispatcher,8.6
+INC00267,SH001649,Vehicle breakdown,Driver,4.0
+INC00268,SH001653,Traffic congestion,Driver,20.7
+INC00269,SH001663,Traffic congestion,Driver,0.5
+INC00270,SH001668,Traffic congestion,Dispatcher,8.5
+INC00271,SH001673,Bad weather,Dispatcher,4.9
+INC00272,SH001679,Traffic congestion,Customer,2.6
+INC00273,SH001686,Vehicle breakdown,Customer,5.8
+INC00274,SH001692,Loading delay at depot,Dispatcher,8.3
+INC00275,SH001704,Vehicle breakdown,Dispatcher,3.5
+INC00276,SH001707,Traffic congestion,Driver,4.8
+INC00277,SH001711,Traffic congestion,Driver,7.9
+INC00278,SH001725,Bad weather,Driver,3.8
+INC00279,SH001732,Loading delay at depot,Customer,2.1
+INC00280,SH001733,Driver shortage,Dispatcher,15.3
+INC00281,SH001760,Loading delay at depot,Dispatcher,1.1
+INC00282,SH001762,Traffic congestion,Dispatcher,2.5
+INC00283,SH001777,Traffic congestion,Driver,5.4
+INC00284,SH001778,Traffic congestion,Driver,6.1
+INC00285,SH001787,Loading delay at depot,Customer,1.0
+INC00286,SH001788,Traffic congestion,Driver,6.3
+INC00287,SH001792,Vehicle breakdown,Customer,3.6
+INC00288,SH001802,Traffic congestion,Driver,3.3
+INC00289,SH001813,Vehicle breakdown,Driver,4.5
+INC00290,SH001817,Traffic congestion,Customer,1.5
+INC00291,SH001823,Traffic congestion,Dispatcher,2.5
+INC00292,SH001827,Traffic congestion,Driver,6.3
+INC00293,SH001846,Driver shortage,Driver,3.2
+INC00294,SH001852,Bad weather,Customer,6.2
+INC00295,SH001857,Traffic congestion,Dispatcher,6.2
+INC00296,SH001858,Traffic congestion,Driver,4.4
+INC00297,SH001860,Road closure / accident,Driver,16.7
+INC00298,SH001862,Traffic congestion,Driver,4.4
+INC00299,SH001872,Loading delay at depot,Driver,5.9
+INC00300,SH001887,Vehicle breakdown,Driver,3.2
+INC00301,SH001897,Traffic congestion,Dispatcher,3.5
+INC00302,SH001900,Customer unavailable,Driver,5.3
+INC00303,SH001904,Traffic congestion,Customer,10.6
+INC00304,SH001918,Traffic congestion,Driver,1.9
+INC00305,SH001920,Traffic congestion,Driver,2.7
+INC00306,SH001921,Traffic congestion,Dispatcher,8.1
+INC00307,SH001926,Vehicle breakdown,Customer,4.6
+INC00308,SH001928,Driver shortage,Driver,13.8
+INC00309,SH001937,Road closure / accident,Driver,5.2
+INC00310,SH001940,Loading delay at depot,Driver,1.5
+INC00311,SH001944,Vehicle breakdown,Dispatcher,8.3
+INC00312,SH001948,Loading delay at depot,Driver,15.5
+INC00313,SH001953,Loading delay at depot,Dispatcher,2.7
+INC00314,SH001968,Traffic congestion,Customer,4.9
+INC00315,SH001980,Traffic congestion,Driver,3.5
+INC00316,SH002006,Traffic congestion,Dispatcher,11.4
+INC00317,SH002015,Vehicle breakdown,Driver,3.1
+INC00318,SH002016,Traffic congestion,Dispatcher,27.2
+INC00319,SH002023,Bad weather,Driver,0.5
+INC00320,SH002035,Driver shortage,Driver,10.3
+INC00321,SH002037,Traffic congestion,Dispatcher,5.7
+INC00322,SH002047,Road closure / accident,Customer,14.8
+INC00323,SH002048,Bad weather,Customer,2.5
+INC00324,SH002053,Driver shortage,Driver,0.4
+INC00325,SH002054,Traffic congestion,Dispatcher,18.8
+INC00326,SH002055,Road closure / accident,Dispatcher,7.4
+INC00327,SH002061,Vehicle breakdown,Dispatcher,3.8
+INC00328,SH002065,Traffic congestion,Dispatcher,4.4
+INC00329,SH002066,Traffic congestion,Driver,6.8
+INC00330,SH002076,Loading delay at depot,Dispatcher,2.7
+INC00331,SH002080,Traffic congestion,Driver,8.4
+INC00332,SH002083,Bad weather,Driver,1.3
+INC00333,SH002094,Traffic congestion,Driver,1.3
+INC00334,SH002102,Traffic congestion,Driver,4.9
+INC00335,SH002114,Road closure / accident,Driver,8.0
+INC00336,SH002133,Loading delay at depot,Dispatcher,8.7
+INC00337,SH002137,Vehicle breakdown,Driver,4.3
+INC00338,SH002140,Traffic congestion,Dispatcher,11.6
+INC00339,SH002142,Loading delay at depot,Driver,7.6
+INC00340,SH002145,Customer unavailable,Driver,12.4
+INC00341,SH002163,Road closure / accident,Driver,2.4
+INC00342,SH002165,Customer unavailable,Dispatcher,3.6
+INC00343,SH002173,Traffic congestion,Driver,6.3
+INC00344,SH002182,Loading delay at depot,Dispatcher,1.1
+INC00345,SH002190,Traffic congestion,Dispatcher,3.6
+INC00346,SH002192,Loading delay at depot,Driver,1.7
+INC00347,SH002195,Bad weather,Driver,6.9
+INC00348,SH002198,Traffic congestion,Dispatcher,10.4
+INC00349,SH002206,Vehicle breakdown,Driver,5.7
+INC00350,SH002209,Loading delay at depot,Driver,1.3
+INC00351,SH002211,Traffic congestion,Dispatcher,10.7
+INC00352,SH002219,Traffic congestion,Driver,2.6
+INC00353,SH002221,Traffic congestion,Dispatcher,10.7
+INC00354,SH002230,Traffic congestion,Dispatcher,5.0
+INC00355,SH002234,Bad weather,Driver,7.2
+INC00356,SH002235,Traffic congestion,Driver,2.8
+INC00357,SH002249,Traffic congestion,Customer,4.5
+INC00358,SH002258,Loading delay at depot,Customer,7.2
+INC00359,SH002264,Driver shortage,Driver,0.8
+INC00360,SH002270,Road closure / accident,Dispatcher,0.7
+INC00361,SH002274,Driver shortage,Driver,12.2
+INC00362,SH002285,Traffic congestion,Dispatcher,4.7
+INC00363,SH002287,Traffic congestion,Customer,10.0
+INC00364,SH002299,Traffic congestion,Driver,0.7
+INC00365,SH002304,Customer unavailable,Driver,5.1
+INC00366,SH002307,Traffic congestion,Dispatcher,9.3
+INC00367,SH002308,Traffic congestion,Driver,4.0
+INC00368,SH002317,Bad weather,Customer,6.3
+INC00369,SH002320,Traffic congestion,Driver,3.3
+INC00370,SH002322,Customer unavailable,Dispatcher,5.1
+INC00371,SH002326,Customer unavailable,Driver,17.8
+INC00372,SH002329,Customer unavailable,Driver,2.6
+INC00373,SH002331,Traffic congestion,Driver,3.2
+INC00374,SH002353,Vehicle breakdown,Dispatcher,6.1
+INC00375,SH002363,Traffic congestion,Dispatcher,3.1
+INC00376,SH002372,Traffic congestion,Driver,12.0
+INC00377,SH002374,Vehicle breakdown,Dispatcher,5.9
+INC00378,SH002376,Traffic congestion,Customer,0.8
+INC00379,SH002378,Driver shortage,Customer,5.2
+INC00380,SH002379,Traffic congestion,Driver,6.5
+INC00381,SH002384,Traffic congestion,Dispatcher,4.8
+INC00382,SH002399,Traffic congestion,Dispatcher,9.5
+INC00383,SH002403,Traffic congestion,Driver,0.9
+INC00384,SH002412,Traffic congestion,Dispatcher,3.1
+INC00385,SH002417,Loading delay at depot,Dispatcher,9.8
+INC00386,SH002422,Traffic congestion,Driver,8.0
+INC00387,SH002423,Traffic congestion,Customer,0.6
+INC00388,SH002427,Bad weather,Driver,4.4
+INC00389,SH002435,Bad weather,Driver,3.1
+INC00390,SH002439,Vehicle breakdown,Driver,7.1
+INC00391,SH002440,Customer unavailable,Driver,4.5
+INC00392,SH002441,Traffic congestion,Driver,4.2
+INC00393,SH002447,Road closure / accident,Dispatcher,5.4
+INC00394,SH002456,Customer unavailable,Dispatcher,14.0
+INC00395,SH002463,Vehicle breakdown,Dispatcher,4.8
+INC00396,SH002472,Traffic congestion,Customer,1.5
+INC00397,SH002476,Customer unavailable,Driver,3.5
+INC00398,SH002478,Traffic congestion,Driver,3.9
+INC00399,SH002486,Road closure / accident,Dispatcher,7.5
+INC00400,SH002494,Customer unavailable,Driver,6.0
+INC00401,SH002508,Traffic congestion,Driver,9.0
+INC00402,SH002520,Traffic congestion,Dispatcher,4.3
+INC00403,SH002521,Vehicle breakdown,Dispatcher,1.1
+INC00404,SH002538,Vehicle breakdown,Driver,9.6
+INC00405,SH002543,Traffic congestion,Driver,5.1
+INC00406,SH002555,Traffic congestion,Driver,3.0
+INC00407,SH002557,Loading delay at depot,Dispatcher,4.3
+INC00408,SH002560,Vehicle breakdown,Driver,6.2
+INC00409,SH002561,Traffic congestion,Driver,8.8
+INC00410,SH002563,Loading delay at depot,Driver,3.9
+INC00411,SH002565,Traffic congestion,Driver,2.3
+INC00412,SH002575,Road closure / accident,Dispatcher,11.2
+INC00413,SH002584,Traffic congestion,Driver,2.8
+INC00414,SH002594,Traffic congestion,Dispatcher,1.6
+INC00415,SH002595,Driver shortage,Driver,9.0
+INC00416,SH002609,Vehicle breakdown,Dispatcher,2.9
+INC00417,SH002615,Traffic congestion,Dispatcher,9.0
+INC00418,SH002626,Traffic congestion,Dispatcher,2.6
+INC00419,SH002628,Vehicle breakdown,Dispatcher,2.2
+INC00420,SH002629,Traffic congestion,Dispatcher,10.4
+INC00421,SH002634,Loading delay at depot,Dispatcher,5.0
+INC00422,SH002643,Vehicle breakdown,Driver,5.9
+INC00423,SH002651,Vehicle breakdown,Dispatcher,1.8
+INC00424,SH002657,Traffic congestion,Dispatcher,4.1
+INC00425,SH002661,Bad weather,Dispatcher,3.6
+INC00426,SH002670,Bad weather,Dispatcher,2.2
+INC00427,SH002672,Driver shortage,Customer,7.9
+INC00428,SH002674,Loading delay at depot,Driver,7.3
+INC00429,SH002682,Customer unavailable,Driver,11.9
+INC00430,SH002683,Traffic congestion,Driver,4.9
+INC00431,SH002694,Loading delay at depot,Driver,18.1
+INC00432,SH002713,Bad weather,Driver,2.3
+INC00433,SH002714,Traffic congestion,Dispatcher,5.8
+INC00434,SH002720,Traffic congestion,Customer,8.1
+INC00435,SH002724,Traffic congestion,Dispatcher,6.5
+INC00436,SH002736,Traffic congestion,Customer,6.3
+INC00437,SH002748,Traffic congestion,Driver,0.9
+INC00438,SH002757,Traffic congestion,Driver,11.7
+INC00439,SH002758,Traffic congestion,Driver,4.2
+INC00440,SH002760,Customer unavailable,Driver,5.1
+INC00441,SH002764,Road closure / accident,Dispatcher,0.8
+INC00442,SH002775,Traffic congestion,Customer,1.9
+INC00443,SH002776,Driver shortage,Driver,2.8
+INC00444,SH002781,Road closure / accident,Driver,5.5
+INC00445,SH002785,Loading delay at depot,Driver,13.4
+INC00446,SH002787,Traffic congestion,Customer,9.6
+INC00447,SH002821,Driver shortage,Customer,2.0
+INC00448,SH002822,Traffic congestion,Driver,1.9
+INC00449,SH002824,Loading delay at depot,Driver,14.1
+INC00450,SH002827,Road closure / accident,Driver,3.6
+INC00451,SH002833,Loading delay at depot,Driver,4.8
+INC00452,SH002846,Vehicle breakdown,Driver,6.7
+INC00453,SH002852,Vehicle breakdown,Customer,6.1
+INC00454,SH002860,Bad weather,Customer,1.3
+INC00455,SH002861,Vehicle breakdown,Driver,7.0
+INC00456,SH002866,Traffic congestion,Customer,0.9
+INC00457,SH002873,Road closure / accident,Driver,5.9
+INC00458,SH002874,Traffic congestion,Customer,2.4
+INC00459,SH002876,Traffic congestion,Driver,5.1
+INC00460,SH002877,Traffic congestion,Driver,2.6
+INC00461,SH002880,Road closure / accident,Driver,10.8
+INC00462,SH002888,Traffic congestion,Driver,5.7
+INC00463,SH002899,Vehicle breakdown,Driver,12.7
+INC00464,SH002901,Bad weather,Dispatcher,3.6
+INC00465,SH002907,Loading delay at depot,Dispatcher,2.2
+INC00466,SH002910,Vehicle breakdown,Customer,16.3
+INC00467,SH002911,Traffic congestion,Dispatcher,8.5
+INC00468,SH002922,Vehicle breakdown,Driver,4.4
+INC00469,SH002930,Traffic congestion,Driver,6.0
+INC00470,SH002935,Traffic congestion,Driver,4.5
+INC00471,SH002936,Traffic congestion,Customer,3.9
+INC00472,SH002942,Traffic congestion,Dispatcher,5.4
+INC00473,SH002946,Road closure / accident,Customer,6.4
+INC00474,SH002954,Bad weather,Driver,5.9
+INC00475,SH002959,Traffic congestion,Dispatcher,1.3
+INC00476,SH002962,Loading delay at depot,Driver,8.9
+INC00477,SH002970,Bad weather,Customer,0.5
+INC00478,SH002985,Vehicle breakdown,Driver,14.2
+INC00479,SH002987,Loading delay at depot,Driver,0.8
+INC00480,SH002992,Vehicle breakdown,Driver,3.4
+INC00481,SH002994,Loading delay at depot,Customer,1.7
+INC00482,SH002995,Traffic congestion,Driver,2.0
+INC00483,SH002998,Bad weather,Dispatcher,11.3
+INC00484,SH003003,Customer unavailable,Dispatcher,2.8
+INC00485,SH003004,Bad weather,Driver,1.2
+INC00486,SH003006,Traffic congestion,Dispatcher,4.0
+INC00487,SH003010,Traffic congestion,Customer,1.7
+INC00488,SH003014,Customer unavailable,Customer,2.2
+INC00489,SH003027,Road closure / accident,Driver,1.0
+INC00490,SH003028,Road closure / accident,Dispatcher,7.4
+INC00491,SH003037,Road closure / accident,Driver,7.6
+INC00492,SH003042,Traffic congestion,Customer,4.3
+INC00493,SH003044,Bad weather,Dispatcher,1.2
+INC00494,SH003045,Vehicle breakdown,Driver,5.6
+INC00495,SH003049,Traffic congestion,Driver,8.3
+INC00496,SH003052,Bad weather,Dispatcher,1.7
+INC00497,SH003056,Traffic congestion,Dispatcher,3.7
+INC00498,SH003073,Traffic congestion,Dispatcher,10.2
+INC00499,SH003086,Traffic congestion,Customer,2.6
+INC00500,SH003104,Traffic congestion,Dispatcher,3.4
+INC00501,SH003121,Vehicle breakdown,Driver,5.9
+INC00502,SH003129,Traffic congestion,Driver,6.7
+INC00503,SH003134,Traffic congestion,Customer,1.9
+INC00504,SH003151,Traffic congestion,Dispatcher,2.8
+INC00505,SH003153,Loading delay at depot,Driver,2.9
+INC00506,SH003155,Bad weather,Dispatcher,0.5
+INC00507,SH003177,Bad weather,Driver,4.3
+INC00508,SH003178,Loading delay at depot,Driver,0.7
+INC00509,SH003189,Traffic congestion,Dispatcher,11.8
+INC00510,SH003191,Traffic congestion,Driver,6.5
+INC00511,SH003211,Traffic congestion,Dispatcher,1.2
+INC00512,SH003218,Driver shortage,Dispatcher,5.4
+INC00513,SH003228,Traffic congestion,Driver,1.0
+INC00514,SH003239,Vehicle breakdown,Driver,2.8
+INC00515,SH003242,Traffic congestion,Driver,5.7
+INC00516,SH003246,Traffic congestion,Driver,8.3
+INC00517,SH003249,Traffic congestion,Driver,2.3
+INC00518,SH003253,Traffic congestion,Driver,2.4
+INC00519,SH003259,Road closure / accident,Driver,10.8
+INC00520,SH003277,Driver shortage,Driver,3.4
+INC00521,SH003278,Bad weather,Driver,3.3
+INC00522,SH003282,Traffic congestion,Driver,11.8
+INC00523,SH003286,Bad weather,Dispatcher,19.5
+INC00524,SH003290,Traffic congestion,Customer,4.8
+INC00525,SH003292,Bad weather,Customer,16.2
+INC00526,SH003294,Traffic congestion,Driver,2.4
+INC00527,SH003298,Traffic congestion,Dispatcher,0.6
+INC00528,SH003300,Traffic congestion,Driver,3.2
+INC00529,SH003308,Loading delay at depot,Driver,5.6
+INC00530,SH003309,Traffic congestion,Driver,8.2
+INC00531,SH003311,Vehicle breakdown,Driver,3.8
+INC00532,SH003313,Vehicle breakdown,Dispatcher,9.7
+INC00533,SH003317,Driver shortage,Driver,1.7
+INC00534,SH003323,Traffic congestion,Driver,5.3
+INC00535,SH003330,Vehicle breakdown,Driver,3.4
+INC00536,SH003331,Loading delay at depot,Driver,1.4
+INC00537,SH003332,Customer unavailable,Customer,6.0
+INC00538,SH003335,Bad weather,Driver,2.2
+INC00539,SH003336,Traffic congestion,Dispatcher,7.0
+INC00540,SH003340,Vehicle breakdown,Driver,1.6
+INC00541,SH003344,Traffic congestion,Driver,5.7
+INC00542,SH003345,Traffic congestion,Dispatcher,1.1
+INC00543,SH003348,Road closure / accident,Driver,12.1
+INC00544,SH003352,Traffic congestion,Driver,1.6
+INC00545,SH003353,Traffic congestion,Dispatcher,11.7
+INC00546,SH003356,Road closure / accident,Driver,9.1
+INC00547,SH003357,Bad weather,Dispatcher,0.5
+INC00548,SH003358,Traffic congestion,Driver,1.7
+INC00549,SH003363,Customer unavailable,Driver,0.5
+INC00550,SH003364,Traffic congestion,Customer,6.3
+INC00551,SH003370,Road closure / accident,Customer,11.6
+INC00552,SH003373,Vehicle breakdown,Driver,9.0
+INC00553,SH003376,Loading delay at depot,Customer,10.8
+INC00554,SH003377,Bad weather,Driver,2.5
+INC00555,SH003382,Road closure / accident,Driver,9.6
+INC00556,SH003389,Traffic congestion,Dispatcher,0.8
+INC00557,SH003390,Traffic congestion,Driver,6.1
+INC00558,SH003393,Loading delay at depot,Driver,8.3
+INC00559,SH003397,Loading delay at depot,Dispatcher,1.9
+INC00560,SH003398,Vehicle breakdown,Dispatcher,11.7
+INC00561,SH003405,Bad weather,Dispatcher,7.0
+INC00562,SH003410,Traffic congestion,Dispatcher,4.6
+INC00563,SH003413,Traffic congestion,Dispatcher,6.9
+INC00564,SH003421,Traffic congestion,Driver,22.7
+INC00565,SH003423,Customer unavailable,Driver,2.5
+INC00566,SH003424,Vehicle breakdown,Driver,0.5
+INC00567,SH003429,Bad weather,Dispatcher,7.7
+INC00568,SH003430,Traffic congestion,Dispatcher,2.0
+INC00569,SH003431,Driver shortage,Dispatcher,0.7
+INC00570,SH003442,Customer unavailable,Driver,8.4
+INC00571,SH003443,Traffic congestion,Dispatcher,2.9
+INC00572,SH003445,Traffic congestion,Customer,5.6
+INC00573,SH003448,Loading delay at depot,Customer,1.3
+INC00574,SH003456,Vehicle breakdown,Driver,16.6
+INC00575,SH003459,Bad weather,Driver,6.1
+INC00576,SH003466,Customer unavailable,Dispatcher,5.4
+INC00577,SH003477,Road closure / accident,Dispatcher,2.0
+INC00578,SH003481,Traffic congestion,Driver,4.9
+INC00579,SH003483,Customer unavailable,Driver,4.6
+INC00580,SH003493,Vehicle breakdown,Driver,2.0
+INC00581,SH003494,Traffic congestion,Customer,9.4
+INC00582,SH003498,Traffic congestion,Customer,15.3
+INC00583,SH003502,Vehicle breakdown,Driver,15.8
+INC00584,SH003505,Vehicle breakdown,Driver,4.6
+INC00585,SH003508,Vehicle breakdown,Dispatcher,4.7
+INC00586,SH003509,Loading delay at depot,Driver,5.7
+INC00587,SH003518,Driver shortage,Customer,5.0
+INC00588,SH003536,Traffic congestion,Driver,4.4
+INC00589,SH003540,Bad weather,Dispatcher,7.2
+INC00590,SH003547,Traffic congestion,Customer,11.2
+INC00591,SH003553,Traffic congestion,Dispatcher,1.6
+INC00592,SH003560,Road closure / accident,Dispatcher,2.8
+INC00593,SH003561,Road closure / accident,Dispatcher,1.6
+INC00594,SH003562,Loading delay at depot,Customer,10.1
+INC00595,SH003569,Traffic congestion,Driver,1.2
+INC00596,SH003571,Bad weather,Driver,2.8
+INC00597,SH003577,Road closure / accident,Customer,4.6
+INC00598,SH003579,Road closure / accident,Driver,4.5
+INC00599,SH003581,Bad weather,Driver,3.0
+INC00600,SH003587,Bad weather,Dispatcher,2.0
+INC00601,SH003589,Road closure / accident,Driver,28.4
+INC00602,SH003591,Road closure / accident,Driver,6.6
+INC00603,SH003592,Customer unavailable,Dispatcher,4.1
+INC00604,SH003596,Bad weather,Dispatcher,8.4
+INC00605,SH003600,Bad weather,Dispatcher,0.9
+INC00606,SH003601,Bad weather,Dispatcher,2.2
+INC00607,SH003605,Traffic congestion,Driver,2.7
+INC00608,SH003612,Traffic congestion,Customer,3.4
+INC00609,SH003622,Loading delay at depot,Customer,6.3
+INC00610,SH003626,Customer unavailable,Driver,5.6
+INC00611,SH003628,Traffic congestion,Driver,11.7
+INC00612,SH003629,Vehicle breakdown,Driver,6.5
+INC00613,SH003636,Vehicle breakdown,Dispatcher,6.0
+INC00614,SH003638,Traffic congestion,Customer,7.3
+INC00615,SH003639,Traffic congestion,Dispatcher,6.2
+INC00616,SH003640,Road closure / accident,Driver,5.7
+INC00617,SH003642,Traffic congestion,Dispatcher,1.5
+INC00618,SH003644,Loading delay at depot,Driver,2.2
+INC00619,SH003653,Vehicle breakdown,Driver,6.2
+INC00620,SH003654,Vehicle breakdown,Driver,1.6
+INC00621,SH003655,Traffic congestion,Driver,10.1
+INC00622,SH003662,Traffic congestion,Driver,8.3
+INC00623,SH003663,Vehicle breakdown,Driver,10.5
+INC00624,SH003676,Traffic congestion,Driver,1.3
+INC00625,SH003677,Traffic congestion,Dispatcher,9.3
+INC00626,SH003680,Traffic congestion,Customer,6.5
+INC00627,SH003692,Customer unavailable,Dispatcher,3.8
+INC00628,SH003695,Traffic congestion,Customer,4.1
+INC00629,SH003697,Road closure / accident,Customer,4.6
+INC00630,SH003708,Customer unavailable,Driver,4.1
+INC00631,SH003714,Customer unavailable,Driver,2.9
+INC00632,SH003715,Traffic congestion,Driver,1.5
+INC00633,SH003720,Vehicle breakdown,Dispatcher,14.1
+INC00634,SH003721,Traffic congestion,Dispatcher,18.3
+INC00635,SH003727,Vehicle breakdown,Driver,8.5
+INC00636,SH003729,Traffic congestion,Driver,3.9
+INC00637,SH003735,Vehicle breakdown,Dispatcher,1.3
+INC00638,SH003740,Road closure / accident,Customer,7.6
+INC00639,SH003742,Traffic congestion,Driver,7.1
+INC00640,SH003743,Road closure / accident,Dispatcher,26.6
+INC00641,SH003746,Road closure / accident,Dispatcher,14.1
+INC00642,SH003749,Traffic congestion,Driver,7.9
+INC00643,SH003750,Vehicle breakdown,Driver,5.1
+INC00644,SH003751,Loading delay at depot,Dispatcher,8.0
+INC00645,SH003762,Traffic congestion,Customer,4.9
+INC00646,SH003764,Traffic congestion,Driver,6.7
+INC00647,SH003767,Traffic congestion,Driver,1.3
+INC00648,SH003770,Loading delay at depot,Dispatcher,14.0
+INC00649,SH003772,Traffic congestion,Driver,0.6
+INC00650,SH003776,Traffic congestion,Driver,2.4
+INC00651,SH003799,Traffic congestion,Dispatcher,24.3
+INC00652,SH003800,Traffic congestion,Driver,5.5
+INC00653,SH003803,Traffic congestion,Driver,3.1
+INC00654,SH003811,Bad weather,Dispatcher,15.0
+INC00655,SH003817,Vehicle breakdown,Dispatcher,2.5
+INC00656,SH003818,Customer unavailable,Driver,6.9
+INC00657,SH003819,Traffic congestion,Driver,3.1
+INC00658,SH003820,Vehicle breakdown,Driver,9.2
+INC00659,SH003831,Loading delay at depot,Driver,1.0
+INC00660,SH003835,Traffic congestion,Dispatcher,9.4
+INC00661,SH003836,Customer unavailable,Driver,3.6
+INC00662,SH003837,Bad weather,Dispatcher,10.9
+INC00663,SH003838,Vehicle breakdown,Dispatcher,2.8
+INC00664,SH003839,Traffic congestion,Driver,7.9
+INC00665,SH003847,Customer unavailable,Dispatcher,11.7
+INC00666,SH003861,Road closure / accident,Dispatcher,4.3
+INC00667,SH003862,Vehicle breakdown,Driver,11.4
+INC00668,SH003864,Traffic congestion,Dispatcher,12.6
+INC00669,SH003865,Traffic congestion,Customer,12.7
+INC00670,SH003866,Traffic congestion,Driver,21.6
+INC00671,SH003869,Traffic congestion,Dispatcher,0.7
+INC00672,SH003884,Traffic congestion,Driver,10.4
+INC00673,SH003885,Loading delay at depot,Driver,4.2
+INC00674,SH003886,Traffic congestion,Driver,3.9
+INC00675,SH003894,Driver shortage,Driver,7.1
+INC00676,SH003899,Traffic congestion,Dispatcher,2.1
+INC00677,SH003905,Traffic congestion,Customer,6.0
+INC00678,SH003907,Customer unavailable,Driver,6.0
+INC00679,SH003908,Loading delay at depot,Driver,1.5
+INC00680,SH003909,Bad weather,Driver,8.5
+INC00681,SH003912,Vehicle breakdown,Dispatcher,0.9
+INC00682,SH003915,Road closure / accident,Dispatcher,15.2
+INC00683,SH003918,Vehicle breakdown,Driver,2.9
+INC00684,SH003919,Traffic congestion,Driver,12.8
+INC00685,SH003922,Traffic congestion,Dispatcher,6.0
+INC00686,SH003926,Vehicle breakdown,Dispatcher,0.6
+INC00687,SH003929,Traffic congestion,Dispatcher,11.7
+INC00688,SH003935,Traffic congestion,Driver,3.3
+INC00689,SH003937,Traffic congestion,Driver,1.3
+INC00690,SH003938,Road closure / accident,Driver,11.5
+INC00691,SH003943,Vehicle breakdown,Dispatcher,9.3
+INC00692,SH003944,Traffic congestion,Dispatcher,0.5
+INC00693,SH003945,Traffic congestion,Driver,5.4
+INC00694,SH003948,Traffic congestion,Driver,5.2
+INC00695,SH003953,Traffic congestion,Driver,3.4
+INC00696,SH003961,Traffic congestion,Dispatcher,11.0
+INC00697,SH003963,Traffic congestion,Dispatcher,6.3
+INC00698,SH003965,Loading delay at depot,Dispatcher,5.4
+INC00699,SH003966,Vehicle breakdown,Dispatcher,6.1
+INC00700,SH003971,Traffic congestion,Dispatcher,3.3
+INC00701,SH003979,Traffic congestion,Customer,2.8
+INC00702,SH003983,Road closure / accident,Dispatcher,5.1
+INC00703,SH003984,Driver shortage,Customer,4.2
+INC00704,SH003986,Vehicle breakdown,Dispatcher,1.9
+INC00705,SH003998,Bad weather,Dispatcher,6.0
+INC00706,SH003999,Vehicle breakdown,Driver,2.8
+INC00707,SH004001,Vehicle breakdown,Driver,2.2
+INC00708,SH004002,Vehicle breakdown,Customer,7.2
+INC00709,SH004024,Road closure / accident,Driver,4.0
+INC00710,SH004025,Traffic congestion,Dispatcher,4.8
+INC00711,SH004029,Vehicle breakdown,Driver,4.0
+INC00712,SH004037,Loading delay at depot,Driver,6.9
+INC00713,SH004040,Traffic congestion,Driver,8.3
+INC00714,SH004042,Bad weather,Driver,0.5
+INC00715,SH004046,Traffic congestion,Dispatcher,4.1
+INC00716,SH004051,Customer unavailable,Driver,0.5
+INC00717,SH004053,Traffic congestion,Driver,3.1
+INC00718,SH004056,Bad weather,Driver,6.7
+INC00719,SH004059,Customer unavailable,Dispatcher,3.6
+INC00720,SH004063,Vehicle breakdown,Driver,3.0
+INC00721,SH004072,Road closure / accident,Driver,1.2
+INC00722,SH004073,Loading delay at depot,Driver,4.6
+INC00723,SH004075,Customer unavailable,Driver,1.5
+INC00724,SH004082,Vehicle breakdown,Driver,17.0
+INC00725,SH004084,Road closure / accident,Driver,2.5
+INC00726,SH004092,Loading delay at depot,Driver,0.6
+INC00727,SH004095,Traffic congestion,Driver,5.4
+INC00728,SH004096,Traffic congestion,Driver,6.4
+INC00729,SH004097,Loading delay at depot,Dispatcher,6.5
+INC00730,SH004110,Traffic congestion,Dispatcher,0.6
+INC00731,SH004116,Traffic congestion,Driver,8.2
+INC00732,SH004121,Traffic congestion,Driver,5.0
+INC00733,SH004122,Bad weather,Dispatcher,3.5
+INC00734,SH004127,Loading delay at depot,Dispatcher,6.9
+INC00735,SH004136,Vehicle breakdown,Driver,6.9
+INC00736,SH004137,Traffic congestion,Driver,1.7
+INC00737,SH004138,Driver shortage,Driver,3.7
+INC00738,SH004139,Traffic congestion,Driver,4.2
+INC00739,SH004145,Traffic congestion,Driver,4.3
+INC00740,SH004147,Road closure / accident,Driver,0.5
+INC00741,SH004158,Traffic congestion,Driver,0.5
+INC00742,SH004159,Bad weather,Customer,9.9
+INC00743,SH004160,Vehicle breakdown,Dispatcher,3.2
+INC00744,SH004162,Traffic congestion,Driver,4.7
+INC00745,SH004163,Bad weather,Driver,23.9
+INC00746,SH004164,Bad weather,Dispatcher,3.6
+INC00747,SH004165,Traffic congestion,Driver,5.6
+INC00748,SH004174,Driver shortage,Dispatcher,2.7
+INC00749,SH004176,Traffic congestion,Dispatcher,0.9
+INC00750,SH004178,Loading delay at depot,Driver,1.7
+INC00751,SH004179,Bad weather,Customer,4.5
+INC00752,SH004183,Traffic congestion,Dispatcher,2.4
+INC00753,SH004193,Traffic congestion,Driver,6.1
+INC00754,SH004203,Loading delay at depot,Dispatcher,3.1
+INC00755,SH004207,Traffic congestion,Driver,2.5
+INC00756,SH004208,Bad weather,Dispatcher,3.0
+INC00757,SH004211,Vehicle breakdown,Driver,6.7
+INC00758,SH004220,Driver shortage,Driver,3.1
+INC00759,SH004224,Traffic congestion,Dispatcher,0.5
+INC00760,SH004238,Traffic congestion,Dispatcher,1.7
+INC00761,SH004245,Traffic congestion,Customer,2.4
+INC00762,SH004254,Loading delay at depot,Driver,1.2
+INC00763,SH004257,Vehicle breakdown,Customer,4.3
+INC00764,SH004264,Traffic congestion,Dispatcher,1.5
+INC00765,SH004269,Loading delay at depot,Customer,7.7
+INC00766,SH004277,Loading delay at depot,Dispatcher,19.0
+INC00767,SH004281,Road closure / accident,Dispatcher,7.1
+INC00768,SH004284,Traffic congestion,Dispatcher,9.1
+INC00769,SH004285,Traffic congestion,Driver,3.5
+INC00770,SH004287,Bad weather,Customer,27.1
+INC00771,SH004288,Vehicle breakdown,Driver,2.1
+INC00772,SH004293,Traffic congestion,Dispatcher,3.6
+INC00773,SH004295,Loading delay at depot,Dispatcher,2.3
+INC00774,SH004296,Vehicle breakdown,Dispatcher,17.9
+INC00775,SH004300,Bad weather,Driver,13.0
+INC00776,SH004303,Customer unavailable,Dispatcher,5.4
+INC00777,SH004311,Customer unavailable,Customer,1.2
+INC00778,SH004318,Loading delay at depot,Customer,4.9
+INC00779,SH004321,Loading delay at depot,Driver,5.4
+INC00780,SH004322,Bad weather,Customer,6.8
+INC00781,SH004324,Traffic congestion,Driver,6.4
+INC00782,SH004329,Customer unavailable,Customer,3.6
+INC00783,SH004339,Customer unavailable,Dispatcher,6.8
+INC00784,SH004341,Vehicle breakdown,Customer,6.5
+INC00785,SH004344,Loading delay at depot,Dispatcher,3.0
+INC00786,SH004347,Traffic congestion,Driver,0.7
+INC00787,SH004351,Driver shortage,Driver,14.3
+INC00788,SH004362,Loading delay at depot,Dispatcher,4.4
+INC00789,SH004364,Customer unavailable,Dispatcher,5.8
+INC00790,SH004365,Traffic congestion,Driver,4.6
+INC00791,SH004372,Loading delay at depot,Dispatcher,6.6
+INC00792,SH004374,Road closure / accident,Dispatcher,24.9
+INC00793,SH004375,Vehicle breakdown,Dispatcher,8.9
+INC00794,SH004376,Traffic congestion,Driver,4.3
+INC00795,SH004379,Vehicle breakdown,Dispatcher,3.8
+INC00796,SH004383,Bad weather,Dispatcher,3.9
+INC00797,SH004385,Bad weather,Driver,1.5
+INC00798,SH004393,Loading delay at depot,Driver,9.2
+INC00799,SH004401,Traffic congestion,Dispatcher,8.7
+INC00800,SH004403,Loading delay at depot,Driver,7.9
+INC00801,SH004409,Bad weather,Driver,2.4
+INC00802,SH004414,Loading delay at depot,Driver,3.3
+INC00803,SH004422,Vehicle breakdown,Customer,2.8
+INC00804,SH004425,Vehicle breakdown,Driver,15.9
+INC00805,SH004428,Vehicle breakdown,Customer,3.7
+INC00806,SH004429,Customer unavailable,Driver,4.1
+INC00807,SH004436,Bad weather,Customer,1.7
+INC00808,SH004443,Traffic congestion,Driver,2.5
+INC00809,SH004469,Driver shortage,Driver,9.8
+INC00810,SH004472,Bad weather,Dispatcher,5.7
+INC00811,SH004473,Traffic congestion,Driver,14.6
+INC00812,SH004481,Loading delay at depot,Driver,7.8
+INC00813,SH004487,Customer unavailable,Customer,10.3
+INC00814,SH004496,Traffic congestion,Driver,3.9
+INC00815,SH004498,Loading delay at depot,Driver,7.6
+INC00816,SH004510,Driver shortage,Dispatcher,5.2
+INC00817,SH004534,Traffic congestion,Dispatcher,9.4
+INC00818,SH004552,Traffic congestion,Dispatcher,2.3
+INC00819,SH004558,Vehicle breakdown,Driver,2.0
+INC00820,SH004571,Traffic congestion,Driver,9.1
+INC00821,SH004578,Loading delay at depot,Dispatcher,10.7
+INC00822,SH004581,Loading delay at depot,Driver,3.1
+INC00823,SH004588,Driver shortage,Customer,2.2
+INC00824,SH004603,Traffic congestion,Dispatcher,5.5
+INC00825,SH004604,Traffic congestion,Driver,10.1
+INC00826,SH004605,Traffic congestion,Customer,7.8
+INC00827,SH004607,Road closure / accident,Dispatcher,3.2
+INC00828,SH004613,Bad weather,Driver,2.9
+INC00829,SH004615,Vehicle breakdown,Driver,10.8
+INC00830,SH004617,Vehicle breakdown,Dispatcher,11.4
+INC00831,SH004628,Loading delay at depot,Dispatcher,1.8
+INC00832,SH004629,Traffic congestion,Customer,3.7
+INC00833,SH004639,Traffic congestion,Driver,8.2
+INC00834,SH004657,Vehicle breakdown,Dispatcher,7.3
+INC00835,SH004658,Traffic congestion,Dispatcher,3.2
+INC00836,SH004668,Traffic congestion,Dispatcher,3.3
+INC00837,SH004670,Traffic congestion,Driver,2.5
+INC00838,SH004689,Traffic congestion,Dispatcher,6.0
+INC00839,SH004691,Traffic congestion,Dispatcher,2.0
+INC00840,SH004712,Customer unavailable,Customer,5.0
+INC00841,SH004722,Vehicle breakdown,Driver,7.2
+INC00842,SH004728,Traffic congestion,Driver,5.6
+INC00843,SH004749,Traffic congestion,Driver,3.0
+INC00844,SH004753,Traffic congestion,Dispatcher,11.9
+INC00845,SH004758,Customer unavailable,Driver,4.6
+INC00846,SH004765,Road closure / accident,Customer,5.8
+INC00847,SH004777,Traffic congestion,Dispatcher,2.5
+INC00848,SH004779,Traffic congestion,Dispatcher,4.4
+INC00849,SH004781,Road closure / accident,Driver,6.0
+INC00850,SH004790,Traffic congestion,Dispatcher,3.3
+INC00851,SH004796,Traffic congestion,Dispatcher,6.4
+INC00852,SH004799,Traffic congestion,Dispatcher,2.1
+INC00853,SH004802,Bad weather,Customer,1.6
+INC00854,SH004807,Vehicle breakdown,Driver,4.8
+INC00855,SH004827,Road closure / accident,Dispatcher,4.2
+INC00856,SH004831,Bad weather,Driver,24.1
+INC00857,SH004846,Traffic congestion,Driver,1.9
+INC00858,SH004848,Bad weather,Dispatcher,8.0
+INC00859,SH004849,Traffic congestion,Driver,2.0
+INC00860,SH004852,Bad weather,Dispatcher,11.5
+INC00861,SH004853,Loading delay at depot,Driver,8.5
+INC00862,SH004862,Traffic congestion,Driver,4.1
+INC00863,SH004879,Traffic congestion,Customer,6.0
+INC00864,SH004881,Loading delay at depot,Dispatcher,2.7
+INC00865,SH004882,Vehicle breakdown,Dispatcher,3.6
+INC00866,SH004886,Vehicle breakdown,Driver,4.6
+INC00867,SH004891,Traffic congestion,Dispatcher,4.1
+INC00868,SH004899,Customer unavailable,Driver,7.6
+INC00869,SH004902,Bad weather,Dispatcher,3.2
+INC00870,SH004905,Bad weather,Dispatcher,2.4
+INC00871,SH004911,Road closure / accident,Dispatcher,5.3
+INC00872,SH004912,Traffic congestion,Dispatcher,9.5
+INC00873,SH004920,Road closure / accident,Driver,0.5
+INC00874,SH004922,Traffic congestion,Driver,5.1
+INC00875,SH004923,Traffic congestion,Driver,2.7
+INC00876,SH004935,Traffic congestion,Dispatcher,4.3
+INC00877,SH004942,Customer unavailable,Dispatcher,4.6
+INC00878,SH004946,Customer unavailable,Customer,2.2
+INC00879,SH004948,Vehicle breakdown,Dispatcher,3.9
+INC00880,SH004956,Traffic congestion,Driver,8.4
+INC00881,SH004960,Vehicle breakdown,Dispatcher,13.5
+INC00882,SH004961,Traffic congestion,Dispatcher,1.7
+INC00883,SH004964,Vehicle breakdown,Driver,3.2
+INC00884,SH004968,Traffic congestion,Dispatcher,15.8
+INC00885,SH004970,Road closure / accident,Dispatcher,5.6
+INC00886,SH004974,Traffic congestion,Dispatcher,1.7
+INC00887,SH004975,Bad weather,Driver,5.7
+INC00888,SH004976,Loading delay at depot,Driver,9.7
+INC00889,SH004985,Loading delay at depot,Customer,7.2
+INC00890,SH004994,Traffic congestion,Customer,5.0
+INC00891,SH005002,Traffic congestion,Driver,1.8
+INC00892,SH005005,Loading delay at depot,Dispatcher,12.1
+INC00893,SH005013,Vehicle breakdown,Driver,7.6
+INC00894,SH005024,Road closure / accident,Dispatcher,12.8
+INC00895,SH005033,Traffic congestion,Dispatcher,5.2
+INC00896,SH005035,Bad weather,Dispatcher,3.4
+INC00897,SH005045,Vehicle breakdown,Driver,8.0
+INC00898,SH005048,Vehicle breakdown,Customer,7.5
+INC00899,SH005053,Traffic congestion,Dispatcher,11.5
+INC00900,SH005058,Bad weather,Driver,3.4
+INC00901,SH005059,Traffic congestion,Driver,7.1
+INC00902,SH005062,Vehicle breakdown,Driver,1.0
+INC00903,SH005071,Road closure / accident,Customer,2.5
+INC00904,SH005074,Customer unavailable,Driver,4.3
+INC00905,SH005085,Traffic congestion,Driver,0.7
+INC00906,SH005086,Bad weather,Dispatcher,6.1
+INC00907,SH005093,Road closure / accident,Driver,2.5
+INC00908,SH005095,Traffic congestion,Driver,3.0
+INC00909,SH005098,Traffic congestion,Driver,0.7
+INC00910,SH005101,Vehicle breakdown,Dispatcher,3.5
+INC00911,SH005103,Bad weather,Dispatcher,5.9
+INC00912,SH005110,Bad weather,Driver,3.7
+INC00913,SH005118,Traffic congestion,Driver,8.3
+INC00914,SH005120,Bad weather,Dispatcher,3.9
+INC00915,SH005121,Vehicle breakdown,Customer,2.8
+INC00916,SH005123,Vehicle breakdown,Driver,9.3
+INC00917,SH005135,Vehicle breakdown,Dispatcher,9.3
+INC00918,SH005136,Traffic congestion,Driver,2.4
+INC00919,SH005137,Road closure / accident,Dispatcher,12.4
+INC00920,SH005140,Traffic congestion,Dispatcher,27.0
+INC00921,SH005149,Road closure / accident,Driver,1.1
+INC00922,SH005167,Loading delay at depot,Driver,13.2
+INC00923,SH005168,Traffic congestion,Dispatcher,1.6
+INC00924,SH005169,Vehicle breakdown,Dispatcher,7.2
+INC00925,SH005171,Traffic congestion,Driver,11.3
+INC00926,SH005172,Bad weather,Dispatcher,5.1
+INC00927,SH005174,Customer unavailable,Dispatcher,3.6
+INC00928,SH005178,Bad weather,Driver,1.1
+INC00929,SH005186,Customer unavailable,Driver,11.4
+INC00930,SH005192,Customer unavailable,Driver,8.6
+INC00931,SH005203,Loading delay at depot,Driver,2.0
+INC00932,SH005208,Customer unavailable,Driver,12.2
+INC00933,SH005212,Loading delay at depot,Customer,7.8
+INC00934,SH005214,Traffic congestion,Dispatcher,5.1
+INC00935,SH005216,Traffic congestion,Dispatcher,9.5
+INC00936,SH005218,Bad weather,Driver,3.4
+INC00937,SH005219,Vehicle breakdown,Dispatcher,4.6
+INC00938,SH005224,Traffic congestion,Customer,12.3
+INC00939,SH005226,Vehicle breakdown,Driver,6.8
+INC00940,SH005230,Loading delay at depot,Driver,7.9
+INC00941,SH005232,Bad weather,Dispatcher,8.5
+INC00942,SH005237,Vehicle breakdown,Customer,2.8
+INC00943,SH005238,Loading delay at depot,Driver,12.6
+INC00944,SH005240,Traffic congestion,Driver,2.0
+INC00945,SH005243,Vehicle breakdown,Driver,5.8
+INC00946,SH005245,Vehicle breakdown,Driver,3.2
+INC00947,SH005249,Loading delay at depot,Driver,1.8
+INC00948,SH005257,Loading delay at depot,Driver,8.1
+INC00949,SH005261,Customer unavailable,Driver,4.9
+INC00950,SH005266,Traffic congestion,Driver,4.3
+INC00951,SH005268,Traffic congestion,Dispatcher,12.4
+INC00952,SH005294,Driver shortage,Driver,3.6
+INC00953,SH005296,Vehicle breakdown,Driver,14.1
+INC00954,SH005300,Bad weather,Dispatcher,1.0
+INC00955,SH005316,Bad weather,Dispatcher,6.2
+INC00956,SH005317,Traffic congestion,Dispatcher,25.0
+INC00957,SH005319,Customer unavailable,Dispatcher,10.1
+INC00958,SH005322,Traffic congestion,Dispatcher,3.5
+INC00959,SH005329,Vehicle breakdown,Dispatcher,2.5
+INC00960,SH005338,Bad weather,Dispatcher,6.6
+INC00961,SH005344,Traffic congestion,Dispatcher,8.3
+INC00962,SH005345,Loading delay at depot,Dispatcher,8.8
+INC00963,SH005350,Vehicle breakdown,Driver,2.6
+INC00964,SH005355,Bad weather,Dispatcher,4.6
+INC00965,SH005359,Vehicle breakdown,Dispatcher,6.0
+INC00966,SH005362,Customer unavailable,Driver,1.4
+INC00967,SH005368,Traffic congestion,Dispatcher,5.9
+INC00968,SH005372,Traffic congestion,Dispatcher,3.0
+INC00969,SH005377,Traffic congestion,Dispatcher,0.9
+INC00970,SH005380,Traffic congestion,Dispatcher,7.0
+INC00971,SH005381,Road closure / accident,Customer,1.0
+INC00972,SH005386,Customer unavailable,Dispatcher,6.2
+INC00973,SH005391,Traffic congestion,Dispatcher,3.2
+INC00974,SH005392,Traffic congestion,Driver,6.0
+INC00975,SH005396,Bad weather,Dispatcher,11.0
+INC00976,SH005410,Bad weather,Dispatcher,8.8
+INC00977,SH005412,Bad weather,Dispatcher,6.7
+INC00978,SH005416,Vehicle breakdown,Customer,2.0
+INC00979,SH005417,Traffic congestion,Dispatcher,8.1
+INC00980,SH005424,Traffic congestion,Driver,7.9
+INC00981,SH005432,Loading delay at depot,Dispatcher,2.6
+INC00982,SH005448,Vehicle breakdown,Dispatcher,14.5
+INC00983,SH005451,Loading delay at depot,Driver,4.1
+INC00984,SH005452,Traffic congestion,Dispatcher,20.0
+INC00985,SH005453,Traffic congestion,Driver,9.5
+INC00986,SH005460,Traffic congestion,Driver,1.6
+INC00987,SH005466,Customer unavailable,Customer,4.9
+INC00988,SH005475,Loading delay at depot,Driver,5.3
+INC00989,SH005476,Traffic congestion,Driver,5.5
+INC00990,SH005482,Vehicle breakdown,Dispatcher,6.0
+INC00991,SH005487,Vehicle breakdown,Dispatcher,8.1
+INC00992,SH005492,Road closure / accident,Driver,2.4
+INC00993,SH005510,Traffic congestion,Driver,16.9
+INC00994,SH005513,Traffic congestion,Driver,5.0
+INC00995,SH005514,Traffic congestion,Driver,2.5
+INC00996,SH005515,Bad weather,Dispatcher,5.5
+INC00997,SH005516,Traffic congestion,Customer,2.8
+INC00998,SH005525,Vehicle breakdown,Driver,4.1
+INC00999,SH005534,Vehicle breakdown,Driver,1.6
+INC01000,SH005543,Traffic congestion,Driver,25.0
+INC01001,SH005546,Vehicle breakdown,Dispatcher,3.8
+INC01002,SH005549,Vehicle breakdown,Customer,2.0
+INC01003,SH005554,Traffic congestion,Driver,7.5
+INC01004,SH005559,Traffic congestion,Dispatcher,14.4
+INC01005,SH005573,Loading delay at depot,Driver,2.6
+INC01006,SH005577,Traffic congestion,Customer,2.8
+INC01007,SH005593,Vehicle breakdown,Dispatcher,1.0
+INC01008,SH005596,Road closure / accident,Driver,9.5
+INC01009,SH005602,Driver shortage,Driver,6.1
+INC01010,SH005604,Vehicle breakdown,Customer,14.3
+INC01011,SH005609,Traffic congestion,Customer,2.8
+INC01012,SH005614,Bad weather,Dispatcher,1.0
+INC01013,SH005618,Driver shortage,Dispatcher,13.6
+INC01014,SH005620,Driver shortage,Dispatcher,1.2
+INC01015,SH005622,Vehicle breakdown,Driver,0.7
+INC01016,SH005626,Loading delay at depot,Driver,1.9
+INC01017,SH005630,Vehicle breakdown,Driver,7.4
+INC01018,SH005642,Traffic congestion,Driver,11.0
+INC01019,SH005644,Bad weather,Driver,8.2
+INC01020,SH005645,Traffic congestion,Dispatcher,6.4
+INC01021,SH005649,Vehicle breakdown,Driver,9.8
+INC01022,SH005657,Vehicle breakdown,Dispatcher,5.4
+INC01023,SH005659,Road closure / accident,Driver,18.3
+INC01024,SH005665,Road closure / accident,Dispatcher,2.6
+INC01025,SH005669,Loading delay at depot,Dispatcher,2.5
+INC01026,SH005671,Traffic congestion,Dispatcher,3.5
+INC01027,SH005683,Vehicle breakdown,Dispatcher,4.8
+INC01028,SH005685,Traffic congestion,Driver,4.8
+INC01029,SH005689,Vehicle breakdown,Dispatcher,2.9
+INC01030,SH005691,Bad weather,Driver,19.8
+INC01031,SH005695,Loading delay at depot,Driver,1.8
+INC01032,SH005697,Traffic congestion,Driver,7.6
+INC01033,SH005700,Traffic congestion,Customer,8.4
+INC01034,SH005719,Traffic congestion,Driver,11.6
+INC01035,SH005721,Traffic congestion,Customer,0.4
+INC01036,SH005722,Road closure / accident,Driver,2.5
+INC01037,SH005723,Traffic congestion,Driver,3.1
+INC01038,SH005726,Traffic congestion,Dispatcher,1.0
+INC01039,SH005728,Traffic congestion,Dispatcher,4.1
+INC01040,SH005741,Traffic congestion,Dispatcher,1.1
+INC01041,SH005745,Driver shortage,Driver,6.7
+INC01042,SH005748,Vehicle breakdown,Driver,3.9
+INC01043,SH005755,Traffic congestion,Driver,3.7
+INC01044,SH005759,Bad weather,Dispatcher,7.7
+INC01045,SH005767,Traffic congestion,Customer,3.1
+INC01046,SH005771,Customer unavailable,Dispatcher,0.8
+INC01047,SH005776,Traffic congestion,Dispatcher,8.7
+INC01048,SH005783,Customer unavailable,Dispatcher,6.4
+INC01049,SH005784,Traffic congestion,Driver,5.2
+INC01050,SH005786,Traffic congestion,Customer,1.0
+INC01051,SH005798,Loading delay at depot,Driver,13.8
+INC01052,SH005800,Bad weather,Driver,6.6
+INC01053,SH005818,Vehicle breakdown,Dispatcher,2.7
+INC01054,SH005821,Traffic congestion,Driver,26.1
+INC01055,SH005822,Traffic congestion,Driver,7.9
+INC01056,SH005823,Traffic congestion,Dispatcher,8.3
+INC01057,SH005832,Traffic congestion,Driver,6.3
+INC01058,SH005842,Loading delay at depot,Dispatcher,4.2
+INC01059,SH005846,Traffic congestion,Driver,6.2
+INC01060,SH005862,Traffic congestion,Driver,6.4
+INC01061,SH005867,Road closure / accident,Driver,2.2
+INC01062,SH005871,Customer unavailable,Driver,1.8
+INC01063,SH005876,Bad weather,Driver,4.7
+INC01064,SH005883,Vehicle breakdown,Dispatcher,11.6
+INC01065,SH005905,Driver shortage,Driver,5.0
+INC01066,SH005908,Bad weather,Driver,0.4
+INC01067,SH005912,Vehicle breakdown,Customer,5.1
+INC01068,SH005913,Traffic congestion,Driver,5.6
+INC01069,SH005922,Traffic congestion,Driver,7.2
+INC01070,SH005929,Traffic congestion,Driver,8.5
+INC01071,SH005934,Traffic congestion,Driver,1.0
+INC01072,SH005938,Traffic congestion,Dispatcher,2.9
+INC01073,SH005945,Customer unavailable,Driver,1.0
+INC01074,SH005951,Customer unavailable,Driver,14.6
+INC01075,SH005964,Traffic congestion,Driver,1.3
+INC01076,SH005967,Bad weather,Dispatcher,15.3
+INC01077,SH005971,Bad weather,Customer,1.6
+INC01078,SH005974,Driver shortage,Dispatcher,0.5
+INC01079,SH005981,Vehicle breakdown,Dispatcher,4.7
+INC01080,SH005986,Traffic congestion,Customer,0.7
+INC01081,SH005989,Traffic congestion,Driver,1.4
+INC01082,SH005992,Traffic congestion,Dispatcher,5.2
+INC01083,SH005993,Vehicle breakdown,Driver,6.2
+INC01084,SH006002,Vehicle breakdown,Dispatcher,10.0
+INC01085,SH006004,Traffic congestion,Driver,8.3
+INC01086,SH006007,Bad weather,Driver,5.0
+INC01087,SH006012,Vehicle breakdown,Driver,1.2
+INC01088,SH006028,Loading delay at depot,Driver,3.0
+INC01089,SH006043,Bad weather,Driver,2.3
+INC01090,SH006046,Traffic congestion,Driver,9.0
+INC01091,SH006063,Traffic congestion,Driver,6.0
+INC01092,SH006076,Vehicle breakdown,Driver,3.7
+INC01093,SH006082,Traffic congestion,Customer,8.8
+INC01094,SH006083,Bad weather,Dispatcher,0.8
+INC01095,SH006084,Traffic congestion,Driver,2.7
+INC01096,SH006095,Traffic congestion,Customer,10.5
+INC01097,SH006099,Bad weather,Customer,1.8
+INC01098,SH006105,Traffic congestion,Dispatcher,1.9
+INC01099,SH006110,Loading delay at depot,Driver,6.9
+INC01100,SH006114,Traffic congestion,Driver,7.0
+INC01101,SH006115,Customer unavailable,Dispatcher,6.4
+INC01102,SH006118,Traffic congestion,Driver,8.0
+INC01103,SH006123,Bad weather,Driver,1.5
+INC01104,SH006127,Loading delay at depot,Driver,5.0
+INC01105,SH006130,Traffic congestion,Driver,2.1
+INC01106,SH006133,Traffic congestion,Driver,2.7
+INC01107,SH006135,Traffic congestion,Dispatcher,10.1
+INC01108,SH006137,Customer unavailable,Driver,2.6
+INC01109,SH006140,Vehicle breakdown,Driver,9.2
+INC01110,SH006142,Traffic congestion,Customer,8.3
+INC01111,SH006150,Driver shortage,Driver,1.0
+INC01112,SH006152,Road closure / accident,Driver,3.7
+INC01113,SH006154,Traffic congestion,Driver,3.6
+INC01114,SH006158,Traffic congestion,Dispatcher,10.4
+INC01115,SH006159,Traffic congestion,Customer,4.9
+INC01116,SH006163,Loading delay at depot,Dispatcher,4.5
+INC01117,SH006164,Driver shortage,Dispatcher,2.4
+INC01118,SH006165,Traffic congestion,Driver,5.0
+INC01119,SH006168,Road closure / accident,Dispatcher,5.8
+INC01120,SH006172,Traffic congestion,Dispatcher,2.5
+INC01121,SH006183,Vehicle breakdown,Driver,10.2
+INC01122,SH006188,Loading delay at depot,Dispatcher,0.5
+INC01123,SH006195,Customer unavailable,Driver,21.0
+INC01124,SH006200,Traffic congestion,Driver,11.3
+INC01125,SH006212,Traffic congestion,Customer,6.6
+INC01126,SH006215,Bad weather,Dispatcher,2.1
+INC01127,SH006220,Traffic congestion,Driver,4.5
+INC01128,SH006226,Road closure / accident,Driver,0.9
+INC01129,SH006235,Driver shortage,Customer,5.6
+INC01130,SH006237,Vehicle breakdown,Dispatcher,4.6
+INC01131,SH006240,Vehicle breakdown,Driver,2.1
+INC01132,SH006254,Traffic congestion,Customer,8.1
+INC01133,SH006258,Traffic congestion,Dispatcher,6.2
+INC01134,SH006259,Bad weather,Driver,15.1
+INC01135,SH006264,Vehicle breakdown,Customer,17.4
+INC01136,SH006266,Customer unavailable,Customer,1.9
+INC01137,SH006268,Road closure / accident,Driver,1.5
+INC01138,SH006284,Traffic congestion,Dispatcher,0.7
+INC01139,SH006286,Vehicle breakdown,Driver,5.0
+INC01140,SH006288,Vehicle breakdown,Customer,4.2
+INC01141,SH006301,Road closure / accident,Dispatcher,3.6
+INC01142,SH006310,Road closure / accident,Driver,2.1
+INC01143,SH006317,Traffic congestion,Dispatcher,2.0
+INC01144,SH006318,Traffic congestion,Customer,0.6
+INC01145,SH006324,Traffic congestion,Driver,2.9
+INC01146,SH006333,Customer unavailable,Driver,16.1
+INC01147,SH006337,Traffic congestion,Customer,8.4
+INC01148,SH006339,Traffic congestion,Driver,1.6
+INC01149,SH006342,Loading delay at depot,Dispatcher,2.2
+INC01150,SH006344,Traffic congestion,Driver,5.7
+INC01151,SH006346,Loading delay at depot,Driver,15.4
+INC01152,SH006364,Driver shortage,Driver,11.8
+INC01153,SH006391,Loading delay at depot,Driver,0.6
+INC01154,SH006396,Traffic congestion,Customer,0.5
+INC01155,SH006400,Traffic congestion,Dispatcher,1.5
+INC01156,SH006405,Vehicle breakdown,Driver,0.4
+INC01157,SH006414,Vehicle breakdown,Customer,2.2
+INC01158,SH006419,Traffic congestion,Dispatcher,7.3
+INC01159,SH006425,Traffic congestion,Driver,3.6
+INC01160,SH006427,Road closure / accident,Driver,2.2
+INC01161,SH006435,Vehicle breakdown,Dispatcher,2.2
+INC01162,SH006438,Vehicle breakdown,Driver,3.4
+INC01163,SH006447,Traffic congestion,Dispatcher,2.4
+INC01164,SH006449,Vehicle breakdown,Customer,2.5
+INC01165,SH006453,Traffic congestion,Dispatcher,1.2
+INC01166,SH006468,Vehicle breakdown,Dispatcher,7.7
+INC01167,SH006471,Traffic congestion,Driver,14.0
+INC01168,SH006481,Loading delay at depot,Driver,4.1
+INC01169,SH006484,Loading delay at depot,Customer,6.3
+INC01170,SH006486,Loading delay at depot,Driver,12.8
+INC01171,SH006487,Loading delay at depot,Driver,9.7
+INC01172,SH006488,Bad weather,Dispatcher,4.4
+INC01173,SH006499,Traffic congestion,Dispatcher,2.6
+INC01174,SH006503,Bad weather,Driver,10.2
+INC01175,SH006504,Vehicle breakdown,Customer,1.2
+INC01176,SH006512,Road closure / accident,Driver,10.1
+INC01177,SH006516,Traffic congestion,Driver,6.8
+INC01178,SH006521,Traffic congestion,Dispatcher,0.6
+INC01179,SH006524,Traffic congestion,Driver,14.2
+INC01180,SH006525,Driver shortage,Customer,7.5
+INC01181,SH006550,Vehicle breakdown,Driver,17.4
+INC01182,SH006551,Traffic congestion,Driver,7.2
+INC01183,SH006556,Road closure / accident,Customer,2.1
+INC01184,SH006560,Traffic congestion,Driver,7.3
+INC01185,SH006574,Road closure / accident,Dispatcher,9.5
+INC01186,SH006577,Traffic congestion,Driver,7.3
+INC01187,SH006584,Traffic congestion,Driver,4.4
+INC01188,SH006586,Traffic congestion,Dispatcher,3.8
+INC01189,SH006590,Vehicle breakdown,Dispatcher,1.9
+INC01190,SH006597,Traffic congestion,Dispatcher,3.3
+INC01191,SH006599,Vehicle breakdown,Customer,2.6
+INC01192,SH006604,Vehicle breakdown,Dispatcher,6.9
+INC01193,SH006610,Traffic congestion,Dispatcher,3.7
+INC01194,SH006611,Traffic congestion,Customer,4.8
+INC01195,SH006612,Loading delay at depot,Driver,20.2
+INC01196,SH006632,Vehicle breakdown,Dispatcher,4.8
+INC01197,SH006633,Loading delay at depot,Driver,14.1
+INC01198,SH006638,Bad weather,Customer,0.5
+INC01199,SH006639,Loading delay at depot,Dispatcher,11.1
+INC01200,SH006651,Vehicle breakdown,Driver,8.5
+INC01201,SH006652,Vehicle breakdown,Dispatcher,7.8
+INC01202,SH006660,Loading delay at depot,Driver,6.7
+INC01203,SH006664,Traffic congestion,Customer,1.1
+INC01204,SH006672,Customer unavailable,Dispatcher,5.0
+INC01205,SH006675,Loading delay at depot,Driver,3.1
+INC01206,SH006676,Loading delay at depot,Driver,3.0
+INC01207,SH006677,Loading delay at depot,Driver,10.0
+INC01208,SH006681,Traffic congestion,Customer,0.5
+INC01209,SH006682,Road closure / accident,Driver,6.2
+INC01210,SH006683,Traffic congestion,Dispatcher,3.7
+INC01211,SH006691,Bad weather,Dispatcher,2.2
+INC01212,SH006705,Traffic congestion,Customer,4.1
+INC01213,SH006711,Traffic congestion,Driver,14.8
+INC01214,SH006721,Road closure / accident,Dispatcher,18.1
+INC01215,SH006723,Loading delay at depot,Dispatcher,8.0
+INC01216,SH006727,Loading delay at depot,Customer,2.6
+INC01217,SH006734,Traffic congestion,Driver,5.4
+INC01218,SH006736,Vehicle breakdown,Dispatcher,2.4
+INC01219,SH006738,Traffic congestion,Driver,2.7
+INC01220,SH006740,Driver shortage,Driver,3.3
+INC01221,SH006751,Road closure / accident,Dispatcher,3.2
+INC01222,SH006753,Traffic congestion,Driver,3.5
+INC01223,SH006761,Customer unavailable,Customer,4.7
+INC01224,SH006765,Traffic congestion,Driver,1.4
+INC01225,SH006786,Loading delay at depot,Driver,8.4
+INC01226,SH006791,Traffic congestion,Driver,9.1
+INC01227,SH006822,Loading delay at depot,Dispatcher,12.5
+INC01228,SH006824,Loading delay at depot,Driver,1.6
+INC01229,SH006827,Driver shortage,Customer,1.1
+INC01230,SH006832,Vehicle breakdown,Driver,1.6
+INC01231,SH006846,Vehicle breakdown,Dispatcher,0.9
+INC01232,SH006850,Loading delay at depot,Dispatcher,6.6
+INC01233,SH006851,Vehicle breakdown,Driver,4.8
+INC01234,SH006856,Driver shortage,Driver,3.2
+INC01235,SH006861,Vehicle breakdown,Driver,1.8
+INC01236,SH006864,Driver shortage,Dispatcher,7.2
+INC01237,SH006871,Vehicle breakdown,Driver,7.1
+INC01238,SH006884,Traffic congestion,Dispatcher,11.3
+INC01239,SH006897,Bad weather,Driver,10.7
+INC01240,SH006898,Loading delay at depot,Dispatcher,7.0
+INC01241,SH006911,Driver shortage,Driver,8.8
+INC01242,SH006938,Customer unavailable,Customer,6.1
+INC01243,SH006947,Vehicle breakdown,Dispatcher,3.9
+INC01244,SH006957,Bad weather,Dispatcher,5.6
+INC01245,SH006958,Traffic congestion,Dispatcher,5.4
+INC01246,SH006959,Traffic congestion,Driver,3.9
+INC01247,SH006960,Bad weather,Customer,25.3
+INC01248,SH006963,Road closure / accident,Driver,9.1
+INC01249,SH006966,Traffic congestion,Dispatcher,0.5
+INC01250,SH006975,Loading delay at depot,Customer,5.3
+INC01251,SH006986,Customer unavailable,Driver,2.5
+INC01252,SH006991,Customer unavailable,Driver,5.4
+INC01253,SH006994,Vehicle breakdown,Driver,2.4
+INC01254,SH007009,Vehicle breakdown,Driver,2.5
+INC01255,SH007011,Traffic congestion,Dispatcher,0.8
+INC01256,SH007015,Traffic congestion,Customer,3.0
+INC01257,SH007030,Traffic congestion,Driver,5.7
+INC01258,SH007032,Customer unavailable,Customer,9.5
+INC01259,SH007035,Traffic congestion,Driver,1.3
+INC01260,SH007044,Traffic congestion,Dispatcher,11.5
+INC01261,SH007045,Driver shortage,Driver,1.6
+INC01262,SH007047,Customer unavailable,Dispatcher,6.8
+INC01263,SH007048,Traffic congestion,Customer,3.7
+INC01264,SH007050,Traffic congestion,Customer,3.7
+INC01265,SH007058,Driver shortage,Customer,8.9
+INC01266,SH007066,Traffic congestion,Driver,8.9
+INC01267,SH007074,Bad weather,Dispatcher,14.4
+INC01268,SH007076,Bad weather,Dispatcher,4.4
+INC01269,SH007081,Customer unavailable,Dispatcher,11.6
+INC01270,SH007082,Vehicle breakdown,Dispatcher,3.5
+INC01271,SH007088,Traffic congestion,Driver,6.3
+INC01272,SH007098,Traffic congestion,Driver,2.7
+INC01273,SH007112,Bad weather,Dispatcher,3.6
+INC01274,SH007122,Vehicle breakdown,Driver,3.5
+INC01275,SH007129,Traffic congestion,Dispatcher,3.1
+INC01276,SH007133,Road closure / accident,Driver,7.0
+INC01277,SH007142,Traffic congestion,Customer,7.1
+INC01278,SH007171,Vehicle breakdown,Driver,6.2
+INC01279,SH007176,Loading delay at depot,Dispatcher,7.3
+INC01280,SH007187,Traffic congestion,Driver,3.9
+INC01281,SH007204,Loading delay at depot,Customer,5.6
+INC01282,SH007206,Loading delay at depot,Customer,4.0
+INC01283,SH007207,Traffic congestion,Driver,4.1
+INC01284,SH007211,Driver shortage,Dispatcher,5.0
+INC01285,SH007212,Traffic congestion,Driver,2.9
+INC01286,SH007218,Vehicle breakdown,Driver,5.2
+INC01287,SH007231,Bad weather,Dispatcher,3.5
+INC01288,SH007247,Traffic congestion,Driver,9.6
+INC01289,SH007250,Traffic congestion,Customer,2.7
+INC01290,SH007262,Vehicle breakdown,Driver,16.1
+INC01291,SH007264,Vehicle breakdown,Dispatcher,4.6
+INC01292,SH007266,Road closure / accident,Driver,2.2
+INC01293,SH007304,Traffic congestion,Dispatcher,5.2
+INC01294,SH007316,Bad weather,Dispatcher,7.6
+INC01295,SH007318,Customer unavailable,Driver,6.5
+INC01296,SH007320,Vehicle breakdown,Dispatcher,6.6
+INC01297,SH007324,Road closure / accident,Dispatcher,7.2
+INC01298,SH007325,Vehicle breakdown,Driver,0.8
+INC01299,SH007328,Driver shortage,Driver,17.0
+INC01300,SH007332,Traffic congestion,Dispatcher,3.1
+INC01301,SH007345,Vehicle breakdown,Driver,4.2
+INC01302,SH007350,Traffic congestion,Driver,7.8
+INC01303,SH007355,Bad weather,Driver,2.8
+INC01304,SH007357,Traffic congestion,Driver,5.0
+INC01305,SH007360,Vehicle breakdown,Driver,2.5
+INC01306,SH007367,Loading delay at depot,Driver,4.6
+INC01307,SH007376,Loading delay at depot,Customer,6.8
+INC01308,SH007381,Vehicle breakdown,Dispatcher,2.7
+INC01309,SH007385,Traffic congestion,Customer,4.1
+INC01310,SH007389,Traffic congestion,Driver,1.7
+INC01311,SH007391,Bad weather,Driver,4.2
+INC01312,SH007392,Traffic congestion,Driver,4.7
+INC01313,SH007402,Customer unavailable,Driver,1.3
+INC01314,SH007403,Road closure / accident,Dispatcher,8.8
+INC01315,SH007406,Customer unavailable,Driver,11.2
+INC01316,SH007412,Bad weather,Driver,3.9
+INC01317,SH007418,Traffic congestion,Customer,18.7
+INC01318,SH007419,Loading delay at depot,Driver,15.3
+INC01319,SH007428,Customer unavailable,Driver,4.1
+INC01320,SH007434,Traffic congestion,Driver,2.2
+INC01321,SH007435,Traffic congestion,Driver,6.6
+INC01322,SH007438,Bad weather,Dispatcher,0.5
+INC01323,SH007464,Traffic congestion,Dispatcher,0.6
+INC01324,SH007473,Bad weather,Driver,3.4
+INC01325,SH007489,Bad weather,Customer,7.1
+INC01326,SH007491,Traffic congestion,Driver,2.3
+INC01327,SH007495,Customer unavailable,Customer,4.0
+INC01328,SH007496,Loading delay at depot,Dispatcher,4.5
+INC01329,SH007501,Bad weather,Dispatcher,4.5
+INC01330,SH007502,Traffic congestion,Dispatcher,9.4
+INC01331,SH007503,Vehicle breakdown,Driver,7.9
+INC01332,SH007504,Road closure / accident,Customer,5.5
+INC01333,SH007513,Loading delay at depot,Customer,4.0
+INC01334,SH007517,Traffic congestion,Driver,5.8
+INC01335,SH007527,Road closure / accident,Driver,5.4
+INC01336,SH007528,Bad weather,Dispatcher,1.3
+INC01337,SH007531,Traffic congestion,Driver,3.9
+INC01338,SH007537,Customer unavailable,Dispatcher,4.6
+INC01339,SH007538,Bad weather,Driver,14.5
+INC01340,SH007543,Customer unavailable,Driver,2.1
+INC01341,SH007545,Traffic congestion,Dispatcher,6.6
+INC01342,SH007549,Customer unavailable,Customer,2.0
+INC01343,SH007551,Traffic congestion,Dispatcher,9.0
+INC01344,SH007552,Vehicle breakdown,Dispatcher,6.1
+INC01345,SH007555,Road closure / accident,Driver,7.3
+INC01346,SH007559,Traffic congestion,Dispatcher,4.4
+INC01347,SH007560,Bad weather,Dispatcher,6.6
+INC01348,SH007567,Road closure / accident,Driver,12.4
+INC01349,SH007575,Traffic congestion,Dispatcher,1.6
+INC01350,SH007586,Loading delay at depot,Driver,6.9
+INC01351,SH007587,Customer unavailable,Dispatcher,2.5
+INC01352,SH007591,Traffic congestion,Driver,14.1
+INC01353,SH007593,Road closure / accident,Dispatcher,6.2
+INC01354,SH007599,Traffic congestion,Dispatcher,2.6
+INC01355,SH007609,Vehicle breakdown,Dispatcher,11.8
+INC01356,SH007611,Traffic congestion,Customer,6.1
+INC01357,SH007614,Traffic congestion,Driver,2.1
+INC01358,SH007623,Vehicle breakdown,Driver,16.4
+INC01359,SH007625,Traffic congestion,Customer,8.2
+INC01360,SH007629,Traffic congestion,Customer,8.9
+INC01361,SH007631,Bad weather,Driver,2.8
+INC01362,SH007638,Customer unavailable,Driver,10.7
+INC01363,SH007646,Vehicle breakdown,Dispatcher,3.4
+INC01364,SH007649,Vehicle breakdown,Dispatcher,4.5
+INC01365,SH007651,Traffic congestion,Driver,3.1
+INC01366,SH007653,Traffic congestion,Dispatcher,4.7
+INC01367,SH007658,Traffic congestion,Dispatcher,7.6
+INC01368,SH007660,Vehicle breakdown,Customer,2.5
+INC01369,SH007664,Road closure / accident,Dispatcher,3.7
+INC01370,SH007667,Vehicle breakdown,Driver,3.9
+INC01371,SH007670,Customer unavailable,Dispatcher,4.4
+INC01372,SH007680,Customer unavailable,Driver,6.4
+INC01373,SH007681,Vehicle breakdown,Dispatcher,10.1
+INC01374,SH007684,Bad weather,Driver,4.8
+INC01375,SH007688,Vehicle breakdown,Dispatcher,4.2
+INC01376,SH007697,Traffic congestion,Driver,4.5
+INC01377,SH007705,Traffic congestion,Customer,16.0
+INC01378,SH007711,Traffic congestion,Driver,5.9
+INC01379,SH007717,Customer unavailable,Driver,3.6
+INC01380,SH007719,Traffic congestion,Driver,2.0
+INC01381,SH007721,Loading delay at depot,Customer,10.9
+INC01382,SH007722,Vehicle breakdown,Driver,3.5
+INC01383,SH007725,Bad weather,Dispatcher,9.8
+INC01384,SH007726,Road closure / accident,Dispatcher,4.4
+INC01385,SH007731,Customer unavailable,Driver,0.8
+INC01386,SH007732,Traffic congestion,Driver,3.2
+INC01387,SH007736,Traffic congestion,Driver,2.7
+INC01388,SH007738,Traffic congestion,Dispatcher,0.6
+INC01389,SH007742,Traffic congestion,Dispatcher,37.2
+INC01390,SH007748,Bad weather,Customer,23.3
+INC01391,SH007752,Vehicle breakdown,Driver,3.1
+INC01392,SH007755,Vehicle breakdown,Customer,1.0
+INC01393,SH007757,Loading delay at depot,Driver,10.5
+INC01394,SH007764,Traffic congestion,Dispatcher,11.3
+INC01395,SH007765,Bad weather,Driver,3.1
+INC01396,SH007776,Traffic congestion,Customer,4.4
+INC01397,SH007779,Bad weather,Driver,8.9
+INC01398,SH007780,Vehicle breakdown,Driver,1.4
+INC01399,SH007785,Loading delay at depot,Dispatcher,1.2
+INC01400,SH007787,Customer unavailable,Driver,6.0
+INC01401,SH007788,Traffic congestion,Driver,3.0
+INC01402,SH007789,Traffic congestion,Dispatcher,6.5
+INC01403,SH007791,Bad weather,Customer,11.5
+INC01404,SH007796,Traffic congestion,Driver,2.7
+INC01405,SH007798,Loading delay at depot,Dispatcher,6.6
+INC01406,SH007799,Vehicle breakdown,Driver,2.5
+INC01407,SH007805,Loading delay at depot,Driver,5.7
+INC01408,SH007807,Customer unavailable,Dispatcher,16.2
+INC01409,SH007809,Customer unavailable,Driver,2.1
+INC01410,SH007823,Vehicle breakdown,Driver,2.0
+INC01411,SH007837,Road closure / accident,Driver,3.5
+INC01412,SH007838,Road closure / accident,Dispatcher,3.3
+INC01413,SH007840,Traffic congestion,Dispatcher,6.8
+INC01414,SH007845,Vehicle breakdown,Customer,19.8
+INC01415,SH007850,Bad weather,Driver,4.6
+INC01416,SH007853,Loading delay at depot,Driver,3.2
+INC01417,SH007862,Traffic congestion,Driver,3.3
+INC01418,SH007863,Traffic congestion,Dispatcher,6.2
+INC01419,SH007864,Loading delay at depot,Driver,7.6
+INC01420,SH007870,Traffic congestion,Customer,1.4
+INC01421,SH007873,Traffic congestion,Driver,3.2
+INC01422,SH007876,Vehicle breakdown,Dispatcher,8.2
+INC01423,SH007879,Bad weather,Dispatcher,2.5
+INC01424,SH007886,Traffic congestion,Driver,4.8
+INC01425,SH007888,Traffic congestion,Driver,2.4
+INC01426,SH007889,Customer unavailable,Dispatcher,22.3
+INC01427,SH007893,Traffic congestion,Driver,4.7
+INC01428,SH007898,Bad weather,Dispatcher,2.5
+INC01429,SH007899,Vehicle breakdown,Dispatcher,9.5
+INC01430,SH007901,Vehicle breakdown,Driver,1.2
+INC01431,SH007904,Bad weather,Customer,4.2
+INC01432,SH007918,Loading delay at depot,Dispatcher,1.6
+INC01433,SH007926,Bad weather,Driver,8.6
+INC01434,SH007929,Traffic congestion,Customer,18.8
+INC01435,SH007931,Traffic congestion,Dispatcher,3.6
+INC01436,SH007935,Vehicle breakdown,Dispatcher,2.4
+INC01437,SH007939,Vehicle breakdown,Driver,7.8
+INC01438,SH007942,Traffic congestion,Dispatcher,10.5
+INC01439,SH007944,Bad weather,Dispatcher,4.5
+INC01440,SH007949,Loading delay at depot,Driver,4.7
+INC01441,SH007958,Vehicle breakdown,Dispatcher,2.9
+INC01442,SH007960,Vehicle breakdown,Dispatcher,2.8
+INC01443,SH007970,Bad weather,Dispatcher,7.9
+INC01444,SH007973,Bad weather,Customer,4.3
+INC01445,SH007976,Vehicle breakdown,Dispatcher,6.4
+INC01446,SH007977,Traffic congestion,Dispatcher,10.3
+INC01447,SH007979,Traffic congestion,Driver,8.2
+INC01448,SH007980,Driver shortage,Customer,11.8
+INC01449,SH007981,Loading delay at depot,Driver,5.2
+INC01450,SH007992,Vehicle breakdown,Driver,3.0
+INC01451,SH007993,Traffic congestion,Dispatcher,3.3
+INC01452,SH007994,Bad weather,Driver,12.2
+INC01453,SH007999,Driver shortage,Driver,7.4
+INC01454,SH008001,Traffic congestion,Driver,4.2
+INC01455,SH008006,Traffic congestion,Customer,0.5
+INC01456,SH008008,Bad weather,Dispatcher,8.2
+INC01457,SH008013,Traffic congestion,Customer,0.5
+INC01458,SH008021,Traffic congestion,Dispatcher,4.5
+INC01459,SH008030,Traffic congestion,Driver,5.5
+INC01460,SH008037,Bad weather,Driver,3.4
+INC01461,SH008040,Vehicle breakdown,Customer,1.2
+INC01462,SH008041,Loading delay at depot,Dispatcher,4.6
+INC01463,SH008042,Traffic congestion,Dispatcher,7.4
+INC01464,SH008055,Bad weather,Driver,15.7
+INC01465,SH008056,Traffic congestion,Driver,1.9
+INC01466,SH008059,Traffic congestion,Driver,9.8
+INC01467,SH008060,Loading delay at depot,Dispatcher,5.9
+INC01468,SH008063,Traffic congestion,Driver,7.2
+INC01469,SH008066,Loading delay at depot,Dispatcher,8.6
+INC01470,SH008071,Customer unavailable,Driver,1.6
+INC01471,SH008072,Traffic congestion,Customer,1.8
+INC01472,SH008074,Loading delay at depot,Driver,4.5
+INC01473,SH008075,Vehicle breakdown,Driver,1.0
+INC01474,SH008076,Traffic congestion,Driver,10.9
+INC01475,SH008078,Traffic congestion,Customer,6.5
+INC01476,SH008096,Traffic congestion,Dispatcher,3.7
+INC01477,SH008097,Bad weather,Driver,4.7
+INC01478,SH008106,Traffic congestion,Dispatcher,5.3
+INC01479,SH008115,Traffic congestion,Driver,3.0
+INC01480,SH008123,Road closure / accident,Dispatcher,4.6
+INC01481,SH008124,Traffic congestion,Dispatcher,7.1
+INC01482,SH008125,Vehicle breakdown,Driver,5.5
+INC01483,SH008128,Bad weather,Dispatcher,3.3
+INC01484,SH008130,Road closure / accident,Driver,7.6
+INC01485,SH008135,Traffic congestion,Customer,1.6
+INC01486,SH008137,Traffic congestion,Driver,4.5
+INC01487,SH008138,Traffic congestion,Dispatcher,4.4
+INC01488,SH008141,Driver shortage,Dispatcher,2.9
+INC01489,SH008150,Traffic congestion,Driver,4.6
+INC01490,SH008156,Loading delay at depot,Driver,3.9
+INC01491,SH008160,Vehicle breakdown,Customer,5.5
+INC01492,SH008161,Customer unavailable,Driver,11.3
+INC01493,SH008169,Driver shortage,Driver,2.3
+INC01494,SH008176,Traffic congestion,Customer,4.9
+INC01495,SH008178,Traffic congestion,Driver,0.6
+INC01496,SH008184,Loading delay at depot,Driver,4.9
+INC01497,SH008191,Traffic congestion,Customer,5.1
+INC01498,SH008219,Traffic congestion,Dispatcher,13.6
+INC01499,SH008227,Loading delay at depot,Dispatcher,3.2
+INC01500,SH008229,Traffic congestion,Dispatcher,2.9
+INC01501,SH008230,Bad weather,Driver,16.8
+INC01502,SH008232,Bad weather,Driver,6.4
+INC01503,SH008240,Vehicle breakdown,Dispatcher,4.2
+INC01504,SH008250,Bad weather,Driver,6.7
+INC01505,SH008254,Vehicle breakdown,Driver,1.5
+INC01506,SH008257,Vehicle breakdown,Dispatcher,10.9
+INC01507,SH008258,Bad weather,Driver,16.4
+INC01508,SH008261,Customer unavailable,Driver,6.9
+INC01509,SH008264,Customer unavailable,Driver,8.5
+INC01510,SH008272,Road closure / accident,Driver,5.6
+INC01511,SH008280,Customer unavailable,Driver,7.6
+INC01512,SH008283,Bad weather,Customer,2.0
+INC01513,SH008286,Loading delay at depot,Driver,6.6
+INC01514,SH008288,Road closure / accident,Driver,10.5
+INC01515,SH008293,Loading delay at depot,Driver,15.2
+INC01516,SH008297,Road closure / accident,Dispatcher,3.2
+INC01517,SH008298,Loading delay at depot,Customer,6.1
+INC01518,SH008310,Customer unavailable,Dispatcher,5.3
+INC01519,SH008314,Customer unavailable,Driver,7.6
+INC01520,SH008326,Traffic congestion,Dispatcher,8.0
+INC01521,SH008331,Traffic congestion,Customer,5.4
+INC01522,SH008334,Customer unavailable,Customer,16.6
+INC01523,SH008336,Traffic congestion,Customer,17.2
+INC01524,SH008338,Road closure / accident,Driver,8.3
+INC01525,SH008343,Bad weather,Customer,15.3
+INC01526,SH008345,Vehicle breakdown,Driver,1.2
+INC01527,SH008348,Customer unavailable,Customer,2.9
+INC01528,SH008349,Bad weather,Dispatcher,0.6
+INC01529,SH008351,Traffic congestion,Dispatcher,14.5
+INC01530,SH008354,Vehicle breakdown,Dispatcher,2.3
+INC01531,SH008355,Traffic congestion,Driver,8.8
+INC01532,SH008357,Loading delay at depot,Dispatcher,2.7
+INC01533,SH008358,Traffic congestion,Dispatcher,1.5
+INC01534,SH008359,Traffic congestion,Dispatcher,5.4
+INC01535,SH008367,Road closure / accident,Driver,3.6
+INC01536,SH008369,Loading delay at depot,Driver,7.4
+INC01537,SH008370,Vehicle breakdown,Driver,7.7
+INC01538,SH008373,Bad weather,Dispatcher,5.5
+INC01539,SH008379,Traffic congestion,Driver,5.0
+INC01540,SH008380,Bad weather,Driver,11.6
+INC01541,SH008383,Traffic congestion,Dispatcher,5.5
+INC01542,SH008393,Bad weather,Customer,0.5
+INC01543,SH008398,Customer unavailable,Driver,4.7
+INC01544,SH008403,Bad weather,Customer,16.4
+INC01545,SH008414,Traffic congestion,Driver,6.1
+INC01546,SH008415,Traffic congestion,Driver,1.1
+INC01547,SH008433,Road closure / accident,Driver,7.0
+INC01548,SH008437,Road closure / accident,Driver,1.4
+INC01549,SH008446,Traffic congestion,Driver,4.7
+INC01550,SH008451,Bad weather,Dispatcher,1.1
+INC01551,SH008453,Traffic congestion,Dispatcher,2.4
+INC01552,SH008455,Traffic congestion,Driver,3.4
+INC01553,SH008461,Traffic congestion,Dispatcher,15.6
+INC01554,SH008469,Customer unavailable,Dispatcher,1.4
+INC01555,SH008470,Traffic congestion,Driver,2.8
+INC01556,SH008478,Traffic congestion,Dispatcher,3.4
+INC01557,SH008479,Road closure / accident,Driver,7.2
+INC01558,SH008484,Loading delay at depot,Driver,10.0
+INC01559,SH008487,Traffic congestion,Driver,1.9
+INC01560,SH008496,Customer unavailable,Dispatcher,2.8
+INC01561,SH008498,Traffic congestion,Customer,12.7
+INC01562,SH008508,Bad weather,Dispatcher,14.6
+INC01563,SH008517,Traffic congestion,Dispatcher,5.3
+INC01564,SH008520,Traffic congestion,Driver,15.2
+INC01565,SH008524,Traffic congestion,Driver,6.1
+INC01566,SH008526,Loading delay at depot,Dispatcher,1.7
+INC01567,SH008530,Customer unavailable,Dispatcher,3.2
+INC01568,SH008531,Driver shortage,Dispatcher,4.0
+INC01569,SH008536,Traffic congestion,Dispatcher,4.6
+INC01570,SH008540,Vehicle breakdown,Dispatcher,5.3
+INC01571,SH008549,Vehicle breakdown,Driver,0.8
+INC01572,SH008550,Road closure / accident,Driver,3.6
+INC01573,SH008557,Vehicle breakdown,Driver,15.6
+INC01574,SH008565,Traffic congestion,Dispatcher,4.3
+INC01575,SH008568,Traffic congestion,Driver,5.9
+INC01576,SH008574,Vehicle breakdown,Customer,7.7
+INC01577,SH008578,Vehicle breakdown,Customer,2.3
+INC01578,SH008579,Traffic congestion,Driver,5.3
+INC01579,SH008581,Customer unavailable,Customer,4.1
+INC01580,SH008583,Traffic congestion,Driver,3.3
+INC01581,SH008587,Loading delay at depot,Dispatcher,4.0
+INC01582,SH008594,Loading delay at depot,Dispatcher,6.2
+INC01583,SH008597,Traffic congestion,Dispatcher,5.1
+INC01584,SH008603,Traffic congestion,Dispatcher,1.5
+INC01585,SH008609,Vehicle breakdown,Driver,10.5
+INC01586,SH008613,Vehicle breakdown,Dispatcher,7.7
+INC01587,SH008619,Vehicle breakdown,Driver,3.6
+INC01588,SH008620,Traffic congestion,Dispatcher,6.5
+INC01589,SH008623,Vehicle breakdown,Dispatcher,20.9
+INC01590,SH008624,Traffic congestion,Customer,2.8
+INC01591,SH008625,Traffic congestion,Customer,6.6
+INC01592,SH008627,Traffic congestion,Dispatcher,2.8
+INC01593,SH008632,Vehicle breakdown,Driver,5.5
+INC01594,SH008633,Vehicle breakdown,Driver,11.8
+INC01595,SH008636,Customer unavailable,Driver,7.9
+INC01596,SH008637,Customer unavailable,Driver,3.6
+INC01597,SH008638,Traffic congestion,Dispatcher,2.4
+INC01598,SH008640,Traffic congestion,Driver,2.1
+INC01599,SH008643,Vehicle breakdown,Dispatcher,17.0
+INC01600,SH008645,Traffic congestion,Driver,3.7
+INC01601,SH008647,Traffic congestion,Driver,1.0
+INC01602,SH008652,Vehicle breakdown,Dispatcher,7.6
+INC01603,SH008673,Vehicle breakdown,Dispatcher,1.7
+INC01604,SH008677,Traffic congestion,Driver,2.7
+INC01605,SH008679,Vehicle breakdown,Driver,6.3
+INC01606,SH008681,Traffic congestion,Dispatcher,2.3
+INC01607,SH008687,Vehicle breakdown,Customer,1.0
+INC01608,SH008688,Traffic congestion,Driver,3.8
+INC01609,SH008697,Vehicle breakdown,Driver,1.8
+INC01610,SH008701,Traffic congestion,Customer,5.9
+INC01611,SH008703,Traffic congestion,Dispatcher,2.6
+INC01612,SH008710,Vehicle breakdown,Driver,8.7
+INC01613,SH008712,Traffic congestion,Dispatcher,3.6
+INC01614,SH008714,Vehicle breakdown,Dispatcher,3.4
+INC01615,SH008723,Traffic congestion,Driver,9.6
+INC01616,SH008733,Traffic congestion,Customer,6.8
+INC01617,SH008737,Loading delay at depot,Dispatcher,3.6
+INC01618,SH008739,Vehicle breakdown,Dispatcher,6.2
+INC01619,SH008740,Driver shortage,Dispatcher,9.7
+INC01620,SH008744,Vehicle breakdown,Driver,2.3
+INC01621,SH008761,Driver shortage,Driver,5.7
+INC01622,SH008770,Traffic congestion,Dispatcher,3.9
+INC01623,SH008771,Bad weather,Dispatcher,6.5
+INC01624,SH008774,Vehicle breakdown,Driver,1.4
+INC01625,SH008778,Traffic congestion,Dispatcher,4.2
+INC01626,SH008780,Vehicle breakdown,Dispatcher,6.9
+INC01627,SH008781,Traffic congestion,Driver,6.9
+INC01628,SH008789,Bad weather,Driver,2.1
+INC01629,SH008792,Traffic congestion,Driver,7.0
+INC01630,SH008800,Vehicle breakdown,Driver,7.3
+INC01631,SH008811,Traffic congestion,Dispatcher,1.4
+INC01632,SH008826,Traffic congestion,Customer,4.3
+INC01633,SH008834,Bad weather,Dispatcher,9.7
+INC01634,SH008836,Vehicle breakdown,Customer,1.9
+INC01635,SH008841,Bad weather,Driver,1.9
+INC01636,SH008851,Road closure / accident,Driver,4.8
+INC01637,SH008858,Road closure / accident,Dispatcher,3.5
+INC01638,SH008859,Road closure / accident,Dispatcher,10.0
+INC01639,SH008860,Traffic congestion,Customer,13.5
+INC01640,SH008865,Traffic congestion,Driver,11.0
+INC01641,SH008866,Customer unavailable,Dispatcher,2.8
+INC01642,SH008869,Traffic congestion,Driver,2.8
+INC01643,SH008872,Vehicle breakdown,Dispatcher,14.7
+INC01644,SH008876,Traffic congestion,Driver,7.5
+INC01645,SH008881,Customer unavailable,Driver,2.9
+INC01646,SH008884,Traffic congestion,Driver,0.8
+INC01647,SH008885,Customer unavailable,Driver,8.5
+INC01648,SH008894,Traffic congestion,Driver,10.0
+INC01649,SH008896,Vehicle breakdown,Driver,2.9
+INC01650,SH008897,Traffic congestion,Customer,9.2
+INC01651,SH008929,Traffic congestion,Driver,6.4
+INC01652,SH008933,Vehicle breakdown,Driver,9.3
+INC01653,SH008936,Vehicle breakdown,Dispatcher,3.8
+INC01654,SH008952,Bad weather,Driver,16.3
+INC01655,SH008958,Traffic congestion,Dispatcher,3.5
+INC01656,SH008960,Bad weather,Dispatcher,5.0
+INC01657,SH008963,Traffic congestion,Driver,3.6
+INC01658,SH008969,Vehicle breakdown,Driver,3.2
+INC01659,SH008970,Vehicle breakdown,Driver,3.2
+INC01660,SH008975,Traffic congestion,Dispatcher,12.5
+INC01661,SH008981,Loading delay at depot,Driver,3.4
+INC01662,SH008989,Loading delay at depot,Driver,14.6
+INC01663,SH008996,Traffic congestion,Dispatcher,3.2
+INC01664,SH008998,Bad weather,Driver,2.2
+INC01665,SH009008,Vehicle breakdown,Driver,11.2
+INC01666,SH009011,Traffic congestion,Driver,7.4
+INC01667,SH009016,Traffic congestion,Dispatcher,7.3
+INC01668,SH009021,Vehicle breakdown,Customer,11.6
+INC01669,SH009023,Traffic congestion,Driver,0.6
+INC01670,SH009028,Traffic congestion,Driver,4.0
+INC01671,SH009029,Traffic congestion,Driver,2.2
+INC01672,SH009031,Loading delay at depot,Dispatcher,10.1
+INC01673,SH009032,Traffic congestion,Dispatcher,4.6
+INC01674,SH009033,Bad weather,Driver,2.2
+INC01675,SH009035,Vehicle breakdown,Driver,3.5
+INC01676,SH009039,Traffic congestion,Driver,4.3
+INC01677,SH009047,Traffic congestion,Dispatcher,5.6
+INC01678,SH009050,Bad weather,Driver,1.8
+INC01679,SH009063,Traffic congestion,Dispatcher,3.6
+INC01680,SH009075,Traffic congestion,Driver,3.9
+INC01681,SH009078,Traffic congestion,Customer,2.4
+INC01682,SH009080,Vehicle breakdown,Driver,5.3
+INC01683,SH009087,Loading delay at depot,Dispatcher,1.3
+INC01684,SH009090,Traffic congestion,Dispatcher,6.4
+INC01685,SH009094,Customer unavailable,Driver,3.6
+INC01686,SH009098,Traffic congestion,Driver,2.7
+INC01687,SH009101,Traffic congestion,Dispatcher,2.9
+INC01688,SH009109,Traffic congestion,Dispatcher,4.1
+INC01689,SH009113,Vehicle breakdown,Dispatcher,13.2
+INC01690,SH009122,Bad weather,Dispatcher,10.0
+INC01691,SH009123,Vehicle breakdown,Dispatcher,6.6
+INC01692,SH009125,Vehicle breakdown,Driver,9.7
+INC01693,SH009128,Traffic congestion,Driver,1.7
+INC01694,SH009130,Traffic congestion,Dispatcher,6.2
+INC01695,SH009132,Traffic congestion,Customer,4.5
+INC01696,SH009143,Traffic congestion,Dispatcher,3.1
+INC01697,SH009151,Bad weather,Driver,2.8
+INC01698,SH009152,Road closure / accident,Driver,0.5
+INC01699,SH009154,Vehicle breakdown,Dispatcher,4.7
+INC01700,SH009164,Traffic congestion,Driver,1.6
+INC01701,SH009165,Traffic congestion,Driver,3.1
+INC01702,SH009173,Driver shortage,Dispatcher,7.6
+INC01703,SH009179,Traffic congestion,Dispatcher,0.6
+INC01704,SH009183,Driver shortage,Dispatcher,1.9
+INC01705,SH009188,Vehicle breakdown,Driver,2.6
+INC01706,SH009190,Driver shortage,Dispatcher,4.9
+INC01707,SH009192,Traffic congestion,Dispatcher,1.8
+INC01708,SH009199,Traffic congestion,Dispatcher,8.6
+INC01709,SH009202,Road closure / accident,Customer,2.8
+INC01710,SH009203,Traffic congestion,Driver,2.9
+INC01711,SH009204,Vehicle breakdown,Driver,2.9
+INC01712,SH009206,Bad weather,Dispatcher,1.3
+INC01713,SH009207,Traffic congestion,Dispatcher,4.8
+INC01714,SH009210,Traffic congestion,Driver,4.9
+INC01715,SH009212,Bad weather,Driver,15.1
+INC01716,SH009214,Bad weather,Driver,6.9
+INC01717,SH009219,Customer unavailable,Dispatcher,8.8
+INC01718,SH009232,Traffic congestion,Dispatcher,1.5
+INC01719,SH009237,Road closure / accident,Driver,6.8
+INC01720,SH009240,Traffic congestion,Customer,3.9
+INC01721,SH009248,Traffic congestion,Customer,0.4
+INC01722,SH009254,Customer unavailable,Dispatcher,5.2
+INC01723,SH009255,Traffic congestion,Dispatcher,4.1
+INC01724,SH009261,Traffic congestion,Driver,1.1
+INC01725,SH009263,Loading delay at depot,Driver,8.9
+INC01726,SH009268,Bad weather,Driver,2.4
+INC01727,SH009273,Bad weather,Dispatcher,2.2
+INC01728,SH009277,Vehicle breakdown,Customer,1.4
+INC01729,SH009285,Vehicle breakdown,Driver,9.8
+INC01730,SH009286,Road closure / accident,Driver,6.9
+INC01731,SH009288,Traffic congestion,Driver,7.7
+INC01732,SH009289,Traffic congestion,Driver,6.7
+INC01733,SH009290,Vehicle breakdown,Driver,4.3
+INC01734,SH009294,Vehicle breakdown,Driver,8.0
+INC01735,SH009299,Traffic congestion,Driver,5.0
+INC01736,SH009302,Bad weather,Dispatcher,14.6
+INC01737,SH009309,Traffic congestion,Driver,7.4
+INC01738,SH009314,Customer unavailable,Driver,3.4
+INC01739,SH009317,Traffic congestion,Driver,4.8
+INC01740,SH009321,Traffic congestion,Dispatcher,13.8
+INC01741,SH009323,Loading delay at depot,Dispatcher,9.1
+INC01742,SH009327,Bad weather,Driver,7.8
+INC01743,SH009334,Vehicle breakdown,Driver,9.8
+INC01744,SH009336,Road closure / accident,Dispatcher,6.5
+INC01745,SH009347,Traffic congestion,Driver,11.1
+INC01746,SH009354,Bad weather,Dispatcher,0.5
+INC01747,SH009356,Road closure / accident,Dispatcher,1.9
+INC01748,SH009360,Traffic congestion,Driver,3.7
+INC01749,SH009361,Loading delay at depot,Driver,11.3
+INC01750,SH009365,Vehicle breakdown,Dispatcher,14.4
+INC01751,SH009370,Loading delay at depot,Driver,5.1
+INC01752,SH009373,Traffic congestion,Driver,0.9
+INC01753,SH009378,Bad weather,Driver,8.1
+INC01754,SH009382,Loading delay at depot,Dispatcher,5.5
+INC01755,SH009389,Customer unavailable,Driver,5.2
+INC01756,SH009391,Traffic congestion,Driver,1.9
+INC01757,SH009395,Loading delay at depot,Dispatcher,4.1
+INC01758,SH009396,Vehicle breakdown,Customer,2.9
+INC01759,SH009397,Road closure / accident,Driver,16.4
+INC01760,SH009400,Bad weather,Driver,5.3
+INC01761,SH009404,Customer unavailable,Driver,14.0
+INC01762,SH009410,Vehicle breakdown,Driver,6.2
+INC01763,SH009414,Driver shortage,Dispatcher,12.1
+INC01764,SH009418,Loading delay at depot,Dispatcher,12.8
+INC01765,SH009420,Road closure / accident,Driver,3.5
+INC01766,SH009429,Bad weather,Driver,8.8
+INC01767,SH009433,Traffic congestion,Driver,2.3
+INC01768,SH009445,Bad weather,Driver,4.2
+INC01769,SH009446,Vehicle breakdown,Customer,4.2
+INC01770,SH009449,Traffic congestion,Driver,5.6
+INC01771,SH009456,Bad weather,Dispatcher,2.5
+INC01772,SH009460,Bad weather,Dispatcher,14.5
+INC01773,SH009461,Traffic congestion,Dispatcher,1.6
+INC01774,SH009466,Road closure / accident,Dispatcher,2.3
+INC01775,SH009469,Traffic congestion,Driver,6.5
+INC01776,SH009476,Road closure / accident,Dispatcher,0.5
+INC01777,SH009485,Vehicle breakdown,Driver,5.6
+INC01778,SH009486,Traffic congestion,Dispatcher,11.9
+INC01779,SH009492,Traffic congestion,Driver,22.3
+INC01780,SH009494,Traffic congestion,Driver,1.8
+INC01781,SH009502,Loading delay at depot,Driver,2.6
+INC01782,SH009505,Road closure / accident,Driver,8.0
+INC01783,SH009508,Road closure / accident,Dispatcher,1.7
+INC01784,SH009514,Vehicle breakdown,Dispatcher,3.2
+INC01785,SH009517,Customer unavailable,Driver,4.4
+INC01786,SH009522,Vehicle breakdown,Dispatcher,9.2
+INC01787,SH009523,Loading delay at depot,Driver,6.0
+INC01788,SH009531,Vehicle breakdown,Customer,2.0
+INC01789,SH009535,Vehicle breakdown,Driver,6.0
+INC01790,SH009537,Traffic congestion,Driver,6.7
+INC01791,SH009538,Traffic congestion,Driver,5.4
+INC01792,SH009541,Traffic congestion,Driver,3.8
+INC01793,SH009547,Vehicle breakdown,Dispatcher,20.9
+INC01794,SH009548,Driver shortage,Driver,0.5
+INC01795,SH009549,Loading delay at depot,Driver,7.9
+INC01796,SH009552,Traffic congestion,Driver,3.0
+INC01797,SH009557,Bad weather,Driver,5.4
+INC01798,SH009559,Customer unavailable,Customer,1.6
+INC01799,SH009566,Vehicle breakdown,Driver,7.0
+INC01800,SH009567,Traffic congestion,Customer,2.4
+INC01801,SH009572,Traffic congestion,Dispatcher,3.8
+INC01802,SH009573,Bad weather,Driver,2.8
+INC01803,SH009578,Vehicle breakdown,Customer,5.8
+INC01804,SH009579,Customer unavailable,Driver,6.1
+INC01805,SH009589,Loading delay at depot,Driver,1.9
+INC01806,SH009603,Traffic congestion,Dispatcher,6.8
+INC01807,SH009610,Traffic congestion,Customer,0.6
+INC01808,SH009615,Traffic congestion,Driver,9.9
+INC01809,SH009618,Vehicle breakdown,Customer,12.5
+INC01810,SH009620,Traffic congestion,Customer,2.0
+INC01811,SH009621,Customer unavailable,Dispatcher,4.3
+INC01812,SH009625,Loading delay at depot,Driver,8.2
+INC01813,SH009626,Traffic congestion,Driver,4.4
+INC01814,SH009627,Vehicle breakdown,Driver,2.2
+INC01815,SH009630,Loading delay at depot,Customer,0.5
+INC01816,SH009631,Customer unavailable,Driver,15.8
+INC01817,SH009633,Bad weather,Driver,9.1
+INC01818,SH009635,Traffic congestion,Dispatcher,1.8
+INC01819,SH009643,Driver shortage,Driver,3.5
+INC01820,SH009645,Customer unavailable,Driver,4.8
+INC01821,SH009649,Traffic congestion,Driver,4.0
+INC01822,SH009653,Traffic congestion,Driver,0.8
+INC01823,SH009661,Loading delay at depot,Customer,5.3
+INC01824,SH009666,Vehicle breakdown,Dispatcher,4.0
+INC01825,SH009668,Traffic congestion,Dispatcher,10.2
+INC01826,SH009673,Loading delay at depot,Driver,6.8
+INC01827,SH009674,Traffic congestion,Dispatcher,0.7
+INC01828,SH009683,Customer unavailable,Dispatcher,6.7
+INC01829,SH009690,Road closure / accident,Customer,3.2
+INC01830,SH009691,Loading delay at depot,Dispatcher,2.2
+INC01831,SH009694,Vehicle breakdown,Driver,2.7
+INC01832,SH009698,Traffic congestion,Dispatcher,2.1
+INC01833,SH009700,Loading delay at depot,Dispatcher,1.2
+INC01834,SH009704,Customer unavailable,Customer,2.3
+INC01835,SH009713,Bad weather,Driver,0.5
+INC01836,SH009719,Road closure / accident,Driver,2.0
+INC01837,SH009721,Bad weather,Driver,11.3
+INC01838,SH009722,Vehicle breakdown,Driver,3.8
+INC01839,SH009730,Traffic congestion,Dispatcher,10.7
+INC01840,SH009732,Road closure / accident,Driver,22.2
+INC01841,SH009733,Traffic congestion,Driver,6.3
+INC01842,SH009734,Vehicle breakdown,Driver,5.3
+INC01843,SH009740,Loading delay at depot,Dispatcher,5.3
+INC01844,SH009741,Vehicle breakdown,Driver,1.7
+INC01845,SH009753,Traffic congestion,Customer,5.4
+INC01846,SH009759,Traffic congestion,Customer,7.4
+INC01847,SH009763,Traffic congestion,Dispatcher,2.8
+INC01848,SH009766,Bad weather,Driver,1.8
+INC01849,SH009774,Vehicle breakdown,Customer,3.4
+INC01850,SH009775,Traffic congestion,Dispatcher,2.6
+INC01851,SH009780,Traffic congestion,Dispatcher,8.6
+INC01852,SH009784,Bad weather,Driver,1.1
+INC01853,SH009785,Traffic congestion,Driver,9.4
+INC01854,SH009787,Traffic congestion,Driver,6.0
+INC01855,SH009788,Loading delay at depot,Driver,7.5
+INC01856,SH009790,Traffic congestion,Dispatcher,6.3
+INC01857,SH009791,Customer unavailable,Dispatcher,4.3
+INC01858,SH009792,Bad weather,Customer,9.0
+INC01859,SH009793,Vehicle breakdown,Dispatcher,4.4
+INC01860,SH009796,Loading delay at depot,Dispatcher,2.4
+INC01861,SH009797,Bad weather,Driver,9.7
+INC01862,SH009800,Traffic congestion,Driver,7.9
+INC01863,SH009805,Traffic congestion,Dispatcher,3.5
+INC01864,SH009810,Traffic congestion,Driver,2.7
+INC01865,SH009816,Customer unavailable,Driver,15.5
+INC01866,SH009817,Traffic congestion,Dispatcher,10.1
+INC01867,SH009823,Vehicle breakdown,Driver,25.1
+INC01868,SH009826,Traffic congestion,Driver,9.9
+INC01869,SH009827,Vehicle breakdown,Driver,4.7
+INC01870,SH009832,Vehicle breakdown,Driver,6.9
+INC01871,SH009835,Road closure / accident,Driver,1.3
+INC01872,SH009836,Traffic congestion,Dispatcher,6.4
+INC01873,SH009837,Customer unavailable,Dispatcher,2.9
+INC01874,SH009852,Traffic congestion,Driver,3.9
+INC01875,SH009854,Traffic congestion,Driver,10.7
+INC01876,SH009855,Loading delay at depot,Dispatcher,3.0
+INC01877,SH009862,Bad weather,Customer,7.7
+INC01878,SH009869,Road closure / accident,Dispatcher,1.1
+INC01879,SH009870,Traffic congestion,Customer,1.1
+INC01880,SH009874,Traffic congestion,Dispatcher,2.3
+INC01881,SH009876,Road closure / accident,Driver,7.0
+INC01882,SH009877,Traffic congestion,Dispatcher,0.7
+INC01883,SH009881,Traffic congestion,Customer,7.9
+INC01884,SH009882,Traffic congestion,Driver,2.6
+INC01885,SH009884,Vehicle breakdown,Driver,11.3
+INC01886,SH009893,Road closure / accident,Driver,2.3
+INC01887,SH009894,Traffic congestion,Customer,14.6
+INC01888,SH009896,Bad weather,Driver,22.3
+INC01889,SH009900,Vehicle breakdown,Dispatcher,2.2
+INC01890,SH009903,Bad weather,Customer,16.7
+INC01891,SH009908,Traffic congestion,Customer,14.1
+INC01892,SH009916,Traffic congestion,Driver,16.2
+INC01893,SH009920,Vehicle breakdown,Customer,32.2
+INC01894,SH009922,Customer unavailable,Driver,4.9
+INC01895,SH009931,Vehicle breakdown,Customer,5.9
+INC01896,SH009938,Vehicle breakdown,Driver,2.7
+INC01897,SH009939,Traffic congestion,Driver,4.2
+INC01898,SH009940,Traffic congestion,Driver,1.5
+INC01899,SH009942,Traffic congestion,Driver,9.1
+INC01900,SH009943,Customer unavailable,Dispatcher,12.1
+INC01901,SH009944,Driver shortage,Driver,1.2
+INC01902,SH009947,Customer unavailable,Driver,3.6
+INC01903,SH009952,Road closure / accident,Dispatcher,7.2
+INC01904,SH009954,Vehicle breakdown,Driver,4.1
+INC01905,SH009960,Vehicle breakdown,Driver,4.3
+INC01906,SH009969,Loading delay at depot,Dispatcher,4.0
+INC01907,SH009970,Vehicle breakdown,Dispatcher,9.2
+INC01908,SH009980,Traffic congestion,Driver,16.9
+INC01909,SH009984,Road closure / accident,Driver,3.7
+INC01910,SH009987,Traffic congestion,Driver,4.0
+INC01911,SH009990,Vehicle breakdown,Driver,9.2
+INC01912,SH009994,Traffic congestion,Driver,3.1
+INC01913,SH009999,Vehicle breakdown,Dispatcher,0.5
+INC01914,SH010001,Road closure / accident,Driver,5.4
+INC01915,SH010002,Traffic congestion,Dispatcher,9.8
+INC01916,SH010008,Traffic congestion,Dispatcher,12.5
+INC01917,SH010010,Traffic congestion,Driver,2.3
+INC01918,SH010022,Traffic congestion,Customer,2.2
+INC01919,SH010032,Traffic congestion,Customer,7.2
+INC01920,SH010034,Traffic congestion,Driver,4.8
+INC01921,SH010039,Traffic congestion,Driver,2.3
+INC01922,SH010048,Road closure / accident,Driver,16.7
+INC01923,SH010057,Traffic congestion,Dispatcher,4.8
+INC01924,SH010058,Road closure / accident,Dispatcher,0.8
+INC01925,SH010062,Customer unavailable,Dispatcher,7.5
+INC01926,SH010063,Bad weather,Customer,7.1
+INC01927,SH010067,Traffic congestion,Dispatcher,5.8
+INC01928,SH010070,Bad weather,Driver,1.7
+INC01929,SH010072,Traffic congestion,Driver,7.2
+INC01930,SH010077,Customer unavailable,Driver,9.8
+INC01931,SH010079,Traffic congestion,Driver,7.3
+INC01932,SH010082,Loading delay at depot,Customer,6.9
+INC01933,SH010083,Customer unavailable,Driver,5.5
+INC01934,SH010085,Bad weather,Driver,3.8
+INC01935,SH010092,Traffic congestion,Customer,2.8
+INC01936,SH010099,Driver shortage,Driver,13.2
+INC01937,SH010102,Vehicle breakdown,Customer,4.2
+INC01938,SH010104,Vehicle breakdown,Customer,6.6
+INC01939,SH010106,Traffic congestion,Customer,7.4
+INC01940,SH010109,Loading delay at depot,Dispatcher,6.1
+INC01941,SH010111,Loading delay at depot,Driver,2.2
+INC01942,SH010115,Driver shortage,Dispatcher,1.9
+INC01943,SH010122,Customer unavailable,Dispatcher,1.2
+INC01944,SH010127,Vehicle breakdown,Dispatcher,34.6
+INC01945,SH010130,Vehicle breakdown,Customer,6.9
+INC01946,SH010135,Traffic congestion,Dispatcher,6.2
+INC01947,SH010141,Traffic congestion,Dispatcher,4.0
+INC01948,SH010144,Traffic congestion,Driver,7.4
+INC01949,SH010147,Traffic congestion,Driver,5.7
+INC01950,SH010148,Bad weather,Dispatcher,8.6
+INC01951,SH010161,Traffic congestion,Driver,3.4
+INC01952,SH010167,Traffic congestion,Driver,0.9
+INC01953,SH010171,Traffic congestion,Driver,11.1
+INC01954,SH010178,Vehicle breakdown,Driver,5.8
+INC01955,SH010196,Customer unavailable,Driver,3.1
+INC01956,SH010200,Vehicle breakdown,Dispatcher,3.6
+INC01957,SH010209,Customer unavailable,Driver,2.1
+INC01958,SH010219,Traffic congestion,Dispatcher,4.2
+INC01959,SH010223,Vehicle breakdown,Dispatcher,13.4
+INC01960,SH010226,Traffic congestion,Driver,3.1
+INC01961,SH010228,Bad weather,Driver,4.7
+INC01962,SH010235,Vehicle breakdown,Driver,6.7
+INC01963,SH010240,Customer unavailable,Dispatcher,6.9
+INC01964,SH010241,Loading delay at depot,Customer,5.2
+INC01965,SH010243,Loading delay at depot,Dispatcher,1.4
+INC01966,SH010244,Loading delay at depot,Driver,7.5
+INC01967,SH010245,Vehicle breakdown,Customer,8.3
+INC01968,SH010250,Vehicle breakdown,Driver,1.9
+INC01969,SH010263,Vehicle breakdown,Driver,30.7
+INC01970,SH010266,Traffic congestion,Dispatcher,1.2
+INC01971,SH010277,Traffic congestion,Dispatcher,6.2
+INC01972,SH010289,Customer unavailable,Customer,1.9
+INC01973,SH010290,Traffic congestion,Driver,2.8
+INC01974,SH010291,Vehicle breakdown,Driver,2.0
+INC01975,SH010300,Road closure / accident,Dispatcher,6.0
+INC01976,SH010310,Loading delay at depot,Dispatcher,7.5
+INC01977,SH010316,Vehicle breakdown,Customer,5.8
+INC01978,SH010319,Customer unavailable,Dispatcher,2.9
+INC01979,SH010324,Traffic congestion,Driver,10.1
+INC01980,SH010327,Customer unavailable,Customer,0.6
+INC01981,SH010328,Vehicle breakdown,Driver,5.8
+INC01982,SH010337,Bad weather,Customer,3.6
+INC01983,SH010339,Loading delay at depot,Driver,3.9
+INC01984,SH010347,Traffic congestion,Driver,4.0
+INC01985,SH010351,Driver shortage,Customer,2.7
+INC01986,SH010356,Customer unavailable,Driver,4.4
+INC01987,SH010364,Bad weather,Driver,9.2
+INC01988,SH010366,Customer unavailable,Driver,2.5
+INC01989,SH010370,Loading delay at depot,Driver,5.3
+INC01990,SH010371,Traffic congestion,Customer,11.7
+INC01991,SH010386,Bad weather,Dispatcher,19.0
+INC01992,SH010398,Bad weather,Driver,1.1
+INC01993,SH010404,Vehicle breakdown,Dispatcher,2.3
+INC01994,SH010406,Vehicle breakdown,Customer,6.5
+INC01995,SH010409,Road closure / accident,Driver,5.2
+INC01996,SH010412,Traffic congestion,Dispatcher,2.2
+INC01997,SH010428,Traffic congestion,Dispatcher,1.4
+INC01998,SH010429,Traffic congestion,Driver,15.6
+INC01999,SH010452,Traffic congestion,Customer,2.8
+INC02000,SH010475,Customer unavailable,Dispatcher,1.7
+INC02001,SH010477,Bad weather,Driver,2.6
+INC02002,SH010478,Driver shortage,Dispatcher,1.0
+INC02003,SH010492,Traffic congestion,Dispatcher,9.6
+INC02004,SH010497,Traffic congestion,Dispatcher,6.7
+INC02005,SH010500,Vehicle breakdown,Dispatcher,4.9
+INC02006,SH010503,Traffic congestion,Driver,8.1
+INC02007,SH010510,Traffic congestion,Dispatcher,9.5
+INC02008,SH010517,Traffic congestion,Driver,4.4
+INC02009,SH010521,Traffic congestion,Driver,9.7
+INC02010,SH010525,Bad weather,Driver,16.9
+INC02011,SH010526,Driver shortage,Driver,2.6
+INC02012,SH010532,Vehicle breakdown,Dispatcher,7.4
+INC02013,SH010535,Traffic congestion,Driver,4.2
+INC02014,SH010546,Vehicle breakdown,Dispatcher,2.3
+INC02015,SH010549,Vehicle breakdown,Dispatcher,3.7
+INC02016,SH010551,Bad weather,Driver,1.9
+INC02017,SH010555,Vehicle breakdown,Dispatcher,4.6
+INC02018,SH010558,Traffic congestion,Customer,3.2
+INC02019,SH010559,Traffic congestion,Dispatcher,2.2
+INC02020,SH010564,Loading delay at depot,Driver,7.5
+INC02021,SH010573,Traffic congestion,Dispatcher,3.6
+INC02022,SH010574,Road closure / accident,Customer,1.8
+INC02023,SH010589,Vehicle breakdown,Driver,4.0
+INC02024,SH010590,Vehicle breakdown,Driver,4.8
+INC02025,SH010592,Driver shortage,Driver,6.2
+INC02026,SH010605,Bad weather,Driver,2.9
+INC02027,SH010610,Traffic congestion,Dispatcher,3.5
+INC02028,SH010615,Loading delay at depot,Dispatcher,4.0
+INC02029,SH010617,Vehicle breakdown,Dispatcher,18.8
+INC02030,SH010618,Traffic congestion,Driver,3.5
+INC02031,SH010626,Traffic congestion,Dispatcher,4.6
+INC02032,SH010627,Traffic congestion,Customer,7.5
+INC02033,SH010628,Driver shortage,Driver,13.8
+INC02034,SH010630,Traffic congestion,Driver,9.1
+INC02035,SH010637,Customer unavailable,Driver,4.4
+INC02036,SH010643,Vehicle breakdown,Driver,6.6
+INC02037,SH010647,Vehicle breakdown,Dispatcher,2.0
+INC02038,SH010651,Vehicle breakdown,Dispatcher,5.5
+INC02039,SH010653,Loading delay at depot,Dispatcher,6.4
+INC02040,SH010655,Traffic congestion,Dispatcher,3.4
+INC02041,SH010659,Loading delay at depot,Driver,5.8
+INC02042,SH010663,Bad weather,Dispatcher,4.4
+INC02043,SH010666,Bad weather,Customer,6.2
+INC02044,SH010668,Vehicle breakdown,Dispatcher,13.5
+INC02045,SH010669,Bad weather,Customer,1.4
+INC02046,SH010671,Bad weather,Customer,13.1
+INC02047,SH010685,Traffic congestion,Driver,6.1
+INC02048,SH010687,Driver shortage,Dispatcher,1.4
+INC02049,SH010690,Customer unavailable,Customer,1.7
+INC02050,SH010702,Traffic congestion,Dispatcher,5.5
+INC02051,SH010706,Traffic congestion,Dispatcher,1.0
+INC02052,SH010707,Bad weather,Driver,1.9
+INC02053,SH010709,Traffic congestion,Dispatcher,3.8
+INC02054,SH010732,Traffic congestion,Customer,0.9
+INC02055,SH010734,Traffic congestion,Driver,15.5
+INC02056,SH010738,Traffic congestion,Driver,0.6
+INC02057,SH010739,Bad weather,Driver,10.4
+INC02058,SH010741,Vehicle breakdown,Dispatcher,1.7
+INC02059,SH010747,Customer unavailable,Dispatcher,6.2
+INC02060,SH010749,Vehicle breakdown,Driver,2.8
+INC02061,SH010756,Traffic congestion,Customer,3.5
+INC02062,SH010760,Traffic congestion,Dispatcher,9.7
+INC02063,SH010766,Vehicle breakdown,Driver,5.0
+INC02064,SH010776,Loading delay at depot,Driver,2.1
+INC02065,SH010777,Vehicle breakdown,Driver,2.3
+INC02066,SH010779,Traffic congestion,Driver,8.6
+INC02067,SH010787,Traffic congestion,Customer,2.3
+INC02068,SH010789,Customer unavailable,Dispatcher,9.1
+INC02069,SH010791,Road closure / accident,Driver,2.6
+INC02070,SH010792,Vehicle breakdown,Dispatcher,8.0
+INC02071,SH010802,Road closure / accident,Driver,5.2
+INC02072,SH010808,Bad weather,Driver,12.1
+INC02073,SH010812,Traffic congestion,Customer,13.1
+INC02074,SH010831,Customer unavailable,Driver,18.4
+INC02075,SH010833,Driver shortage,Driver,6.3
+INC02076,SH010844,Customer unavailable,Dispatcher,3.7
+INC02077,SH010847,Traffic congestion,Driver,16.5
+INC02078,SH010856,Road closure / accident,Dispatcher,1.6
+INC02079,SH010858,Driver shortage,Driver,4.6
+INC02080,SH010863,Customer unavailable,Customer,2.8
+INC02081,SH010867,Bad weather,Customer,3.3
+INC02082,SH010872,Vehicle breakdown,Dispatcher,8.6
+INC02083,SH010874,Traffic congestion,Dispatcher,2.9
+INC02084,SH010883,Road closure / accident,Driver,6.0
+INC02085,SH010888,Vehicle breakdown,Customer,9.5
+INC02086,SH010893,Bad weather,Dispatcher,17.6
+INC02087,SH010897,Vehicle breakdown,Dispatcher,9.0
+INC02088,SH010905,Vehicle breakdown,Dispatcher,3.8
+INC02089,SH010915,Customer unavailable,Dispatcher,4.3
+INC02090,SH010923,Traffic congestion,Dispatcher,4.7
+INC02091,SH010929,Customer unavailable,Dispatcher,10.4
+INC02092,SH010931,Bad weather,Driver,1.9
+INC02093,SH010932,Traffic congestion,Driver,7.7
+INC02094,SH010935,Traffic congestion,Dispatcher,2.0
+INC02095,SH010939,Customer unavailable,Customer,3.3
+INC02096,SH010950,Traffic congestion,Driver,7.8
+INC02097,SH010951,Traffic congestion,Customer,3.5
+INC02098,SH010954,Vehicle breakdown,Dispatcher,8.7
+INC02099,SH010963,Bad weather,Driver,1.1
+INC02100,SH010964,Traffic congestion,Dispatcher,10.2
+INC02101,SH010967,Loading delay at depot,Driver,0.9
+INC02102,SH010971,Vehicle breakdown,Dispatcher,1.4
+INC02103,SH010972,Traffic congestion,Dispatcher,1.7
+INC02104,SH010974,Vehicle breakdown,Driver,5.2
+INC02105,SH010983,Vehicle breakdown,Dispatcher,5.5
+INC02106,SH010984,Road closure / accident,Driver,7.6
+INC02107,SH010991,Bad weather,Customer,6.8
+INC02108,SH010993,Customer unavailable,Dispatcher,2.2
+INC02109,SH010994,Traffic congestion,Driver,3.7
+INC02110,SH011003,Loading delay at depot,Driver,10.3
+INC02111,SH011005,Road closure / accident,Driver,2.4
+INC02112,SH011009,Traffic congestion,Dispatcher,9.7
+INC02113,SH011010,Traffic congestion,Driver,9.3
+INC02114,SH011021,Vehicle breakdown,Dispatcher,16.0
+INC02115,SH011027,Driver shortage,Dispatcher,2.0
+INC02116,SH011030,Traffic congestion,Dispatcher,4.5
+INC02117,SH011034,Traffic congestion,Dispatcher,7.2
+INC02118,SH011036,Traffic congestion,Customer,10.3
+INC02119,SH011051,Vehicle breakdown,Driver,6.5
+INC02120,SH011052,Road closure / accident,Driver,2.5
+INC02121,SH011053,Traffic congestion,Customer,1.4
+INC02122,SH011056,Road closure / accident,Dispatcher,7.7
+INC02123,SH011058,Traffic congestion,Driver,4.0
+INC02124,SH011067,Driver shortage,Driver,2.4
+INC02125,SH011085,Vehicle breakdown,Dispatcher,5.2
+INC02126,SH011087,Traffic congestion,Driver,14.4
+INC02127,SH011090,Traffic congestion,Dispatcher,4.4
+INC02128,SH011091,Road closure / accident,Driver,5.6
+INC02129,SH011095,Traffic congestion,Driver,11.3
+INC02130,SH011096,Customer unavailable,Dispatcher,5.8
+INC02131,SH011100,Driver shortage,Driver,7.7
+INC02132,SH011105,Road closure / accident,Dispatcher,10.4
+INC02133,SH011110,Loading delay at depot,Driver,3.6
+INC02134,SH011127,Bad weather,Driver,2.2
+INC02135,SH011137,Traffic congestion,Driver,2.3
+INC02136,SH011141,Traffic congestion,Dispatcher,5.4
+INC02137,SH011142,Vehicle breakdown,Driver,2.3
+INC02138,SH011149,Traffic congestion,Driver,1.4
+INC02139,SH011150,Driver shortage,Dispatcher,3.3
+INC02140,SH011151,Vehicle breakdown,Customer,1.3
+INC02141,SH011155,Vehicle breakdown,Dispatcher,9.9
+INC02142,SH011156,Vehicle breakdown,Driver,1.7
+INC02143,SH011157,Vehicle breakdown,Driver,2.3
+INC02144,SH011159,Bad weather,Dispatcher,3.0
+INC02145,SH011160,Vehicle breakdown,Customer,4.9
+INC02146,SH011161,Driver shortage,Dispatcher,0.5
+INC02147,SH011166,Traffic congestion,Customer,3.6
+INC02148,SH011168,Traffic congestion,Driver,2.3
+INC02149,SH011171,Traffic congestion,Dispatcher,11.0
+INC02150,SH011178,Driver shortage,Dispatcher,11.3
+INC02151,SH011184,Traffic congestion,Dispatcher,3.4
+INC02152,SH011188,Bad weather,Dispatcher,7.3
+INC02153,SH011189,Bad weather,Dispatcher,0.5
+INC02154,SH011196,Traffic congestion,Dispatcher,5.2
+INC02155,SH011197,Traffic congestion,Dispatcher,16.0
+INC02156,SH011198,Customer unavailable,Dispatcher,6.3
+INC02157,SH011200,Road closure / accident,Driver,20.9
+INC02158,SH011223,Traffic congestion,Driver,10.1
+INC02159,SH011224,Traffic congestion,Dispatcher,4.8
+INC02160,SH011225,Traffic congestion,Driver,1.3
+INC02161,SH011228,Road closure / accident,Driver,7.7
+INC02162,SH011230,Traffic congestion,Customer,3.7
+INC02163,SH011236,Vehicle breakdown,Driver,1.7
+INC02164,SH011240,Loading delay at depot,Driver,5.3
+INC02165,SH011241,Traffic congestion,Driver,3.8
+INC02166,SH011246,Loading delay at depot,Dispatcher,4.4
+INC02167,SH011248,Vehicle breakdown,Driver,7.4
+INC02168,SH011250,Customer unavailable,Driver,14.2
+INC02169,SH011253,Traffic congestion,Driver,7.1
+INC02170,SH011255,Loading delay at depot,Driver,0.5
+INC02171,SH011257,Traffic congestion,Driver,6.9
+INC02172,SH011259,Vehicle breakdown,Driver,8.7
+INC02173,SH011262,Traffic congestion,Driver,0.7
+INC02174,SH011263,Loading delay at depot,Driver,1.1
+INC02175,SH011266,Traffic congestion,Customer,2.3
+INC02176,SH011267,Traffic congestion,Customer,5.1
+INC02177,SH011271,Bad weather,Customer,4.0
+INC02178,SH011280,Vehicle breakdown,Dispatcher,7.6
+INC02179,SH011281,Bad weather,Dispatcher,7.0
+INC02180,SH011293,Customer unavailable,Dispatcher,1.1
+INC02181,SH011294,Loading delay at depot,Driver,1.5
+INC02182,SH011303,Loading delay at depot,Driver,13.0
+INC02183,SH011307,Bad weather,Driver,6.9
+INC02184,SH011311,Driver shortage,Customer,3.0
+INC02185,SH011314,Customer unavailable,Driver,3.1
+INC02186,SH011315,Traffic congestion,Driver,2.6
+INC02187,SH011331,Road closure / accident,Driver,5.3
+INC02188,SH011338,Vehicle breakdown,Driver,8.6
+INC02189,SH011340,Traffic congestion,Driver,4.3
+INC02190,SH011341,Customer unavailable,Driver,7.2
+INC02191,SH011357,Traffic congestion,Dispatcher,9.1
+INC02192,SH011362,Vehicle breakdown,Dispatcher,10.4
+INC02193,SH011365,Vehicle breakdown,Driver,9.0
+INC02194,SH011366,Bad weather,Customer,1.7
+INC02195,SH011370,Road closure / accident,Dispatcher,4.4
+INC02196,SH011372,Traffic congestion,Driver,12.1
+INC02197,SH011373,Vehicle breakdown,Driver,1.8
+INC02198,SH011377,Vehicle breakdown,Customer,8.7
+INC02199,SH011380,Traffic congestion,Driver,4.8
+INC02200,SH011396,Bad weather,Driver,4.1
+INC02201,SH011407,Vehicle breakdown,Driver,8.1
+INC02202,SH011416,Traffic congestion,Driver,3.0
+INC02203,SH011419,Vehicle breakdown,Driver,1.9
+INC02204,SH011426,Vehicle breakdown,Dispatcher,1.0
+INC02205,SH011429,Loading delay at depot,Dispatcher,7.1
+INC02206,SH011432,Traffic congestion,Dispatcher,18.4
+INC02207,SH011444,Loading delay at depot,Customer,4.5
+INC02208,SH011450,Vehicle breakdown,Driver,4.4
+INC02209,SH011452,Customer unavailable,Driver,1.3
+INC02210,SH011456,Traffic congestion,Dispatcher,10.0
+INC02211,SH011461,Bad weather,Driver,7.1
+INC02212,SH011466,Road closure / accident,Driver,6.6
+INC02213,SH011467,Bad weather,Dispatcher,2.4
+INC02214,SH011469,Vehicle breakdown,Driver,4.6
+INC02215,SH011476,Driver shortage,Dispatcher,0.7
+INC02216,SH011477,Traffic congestion,Dispatcher,6.2
+INC02217,SH011479,Traffic congestion,Customer,1.8
+INC02218,SH011480,Traffic congestion,Driver,9.2
+INC02219,SH011484,Traffic congestion,Driver,6.8
+INC02220,SH011485,Traffic congestion,Dispatcher,1.0
+INC02221,SH011486,Traffic congestion,Dispatcher,1.8
+INC02222,SH011491,Road closure / accident,Dispatcher,3.2
+INC02223,SH011492,Vehicle breakdown,Dispatcher,4.3
+INC02224,SH011497,Vehicle breakdown,Dispatcher,11.4
+INC02225,SH011498,Customer unavailable,Dispatcher,2.6
+INC02226,SH011499,Traffic congestion,Driver,16.1
+INC02227,SH011506,Traffic congestion,Dispatcher,8.8
+INC02228,SH011512,Traffic congestion,Driver,5.6
+INC02229,SH011518,Bad weather,Dispatcher,10.0
+INC02230,SH011523,Customer unavailable,Driver,4.7
+INC02231,SH011528,Traffic congestion,Driver,4.7
+INC02232,SH011529,Traffic congestion,Driver,4.1
+INC02233,SH011530,Loading delay at depot,Driver,3.9
+INC02234,SH011536,Customer unavailable,Driver,5.3
+INC02235,SH011537,Traffic congestion,Driver,4.9
+INC02236,SH011545,Driver shortage,Driver,2.1
+INC02237,SH011551,Bad weather,Driver,1.4
+INC02238,SH011554,Loading delay at depot,Customer,2.1
+INC02239,SH011558,Traffic congestion,Dispatcher,7.0
+INC02240,SH011560,Road closure / accident,Dispatcher,0.8
+INC02241,SH011562,Vehicle breakdown,Driver,1.6
+INC02242,SH011564,Bad weather,Driver,9.0
+INC02243,SH011566,Traffic congestion,Driver,5.2
+INC02244,SH011568,Vehicle breakdown,Dispatcher,2.0
+INC02245,SH011580,Traffic congestion,Driver,0.5
+INC02246,SH011584,Customer unavailable,Dispatcher,1.3
+INC02247,SH011586,Bad weather,Driver,8.7
+INC02248,SH011587,Vehicle breakdown,Customer,0.5
+INC02249,SH011588,Bad weather,Driver,9.6
+INC02250,SH011589,Road closure / accident,Driver,12.7
+INC02251,SH011590,Traffic congestion,Driver,8.1
+INC02252,SH011597,Loading delay at depot,Dispatcher,7.4
+INC02253,SH011598,Traffic congestion,Customer,11.9
+INC02254,SH011601,Bad weather,Dispatcher,2.5
+INC02255,SH011602,Loading delay at depot,Customer,19.1
+INC02256,SH011608,Vehicle breakdown,Dispatcher,5.5
+INC02257,SH011609,Loading delay at depot,Driver,2.1
+INC02258,SH011612,Road closure / accident,Driver,4.2
+INC02259,SH011620,Traffic congestion,Driver,8.0
+INC02260,SH011623,Traffic congestion,Dispatcher,4.2
+INC02261,SH011626,Traffic congestion,Dispatcher,5.7
+INC02262,SH011631,Bad weather,Dispatcher,3.5
+INC02263,SH011635,Customer unavailable,Dispatcher,0.6
+INC02264,SH011636,Traffic congestion,Dispatcher,6.6
+INC02265,SH011642,Vehicle breakdown,Driver,12.3
+INC02266,SH011646,Traffic congestion,Dispatcher,2.9
+INC02267,SH011651,Bad weather,Dispatcher,2.5
+INC02268,SH011652,Vehicle breakdown,Driver,6.4
+INC02269,SH011655,Bad weather,Driver,9.1
+INC02270,SH011657,Vehicle breakdown,Dispatcher,19.2
+INC02271,SH011659,Loading delay at depot,Driver,3.3
+INC02272,SH011664,Customer unavailable,Customer,12.5
+INC02273,SH011665,Vehicle breakdown,Dispatcher,2.9
+INC02274,SH011671,Vehicle breakdown,Driver,5.4
+INC02275,SH011672,Vehicle breakdown,Driver,1.1
+INC02276,SH011676,Bad weather,Dispatcher,4.8
+INC02277,SH011677,Traffic congestion,Driver,4.7
+INC02278,SH011678,Traffic congestion,Dispatcher,6.0
+INC02279,SH011679,Bad weather,Driver,22.1
+INC02280,SH011688,Driver shortage,Driver,18.3
+INC02281,SH011690,Vehicle breakdown,Driver,7.1
+INC02282,SH011696,Loading delay at depot,Customer,7.1
+INC02283,SH011701,Loading delay at depot,Dispatcher,3.4
+INC02284,SH011706,Bad weather,Dispatcher,7.6
+INC02285,SH011708,Traffic congestion,Driver,0.8
+INC02286,SH011713,Vehicle breakdown,Dispatcher,15.9
+INC02287,SH011716,Traffic congestion,Driver,4.7
+INC02288,SH011718,Vehicle breakdown,Dispatcher,1.6
+INC02289,SH011719,Loading delay at depot,Driver,9.4
+INC02290,SH011721,Road closure / accident,Customer,5.4
+INC02291,SH011731,Vehicle breakdown,Dispatcher,4.4
+INC02292,SH011732,Traffic congestion,Driver,0.8
+INC02293,SH011737,Loading delay at depot,Dispatcher,3.8
+INC02294,SH011747,Customer unavailable,Dispatcher,11.3
+INC02295,SH011749,Traffic congestion,Driver,4.6
+INC02296,SH011754,Traffic congestion,Dispatcher,2.8
+INC02297,SH011755,Road closure / accident,Driver,7.2
+INC02298,SH011756,Road closure / accident,Driver,5.5
+INC02299,SH011757,Loading delay at depot,Driver,5.2
+INC02300,SH011758,Bad weather,Dispatcher,1.8
+INC02301,SH011759,Traffic congestion,Driver,6.4
+INC02302,SH011761,Road closure / accident,Dispatcher,8.1
+INC02303,SH011766,Vehicle breakdown,Dispatcher,0.9
+INC02304,SH011783,Traffic congestion,Driver,0.7
+INC02305,SH011785,Traffic congestion,Dispatcher,1.6
+INC02306,SH011786,Bad weather,Dispatcher,4.3
+INC02307,SH011790,Loading delay at depot,Driver,2.7
+INC02308,SH011793,Traffic congestion,Dispatcher,5.2
+INC02309,SH011805,Loading delay at depot,Dispatcher,4.1
+INC02310,SH011811,Bad weather,Dispatcher,0.8
+INC02311,SH011813,Traffic congestion,Driver,1.4
+INC02312,SH011815,Loading delay at depot,Driver,5.2
+INC02313,SH011818,Vehicle breakdown,Dispatcher,7.0
+INC02314,SH011819,Road closure / accident,Customer,2.9
+INC02315,SH011823,Vehicle breakdown,Customer,3.7
+INC02316,SH011827,Traffic congestion,Dispatcher,2.6
+INC02317,SH011828,Vehicle breakdown,Customer,20.3
+INC02318,SH011829,Bad weather,Driver,1.6
+INC02319,SH011830,Vehicle breakdown,Driver,10.5
+INC02320,SH011831,Bad weather,Dispatcher,1.7
+INC02321,SH011833,Bad weather,Driver,11.9
+INC02322,SH011836,Bad weather,Driver,1.1
+INC02323,SH011838,Vehicle breakdown,Dispatcher,0.7
+INC02324,SH011840,Bad weather,Driver,9.2
+INC02325,SH011855,Traffic congestion,Driver,1.7
+INC02326,SH011858,Customer unavailable,Dispatcher,9.2
+INC02327,SH011864,Customer unavailable,Customer,2.9
+INC02328,SH011865,Traffic congestion,Driver,1.7
+INC02329,SH011866,Traffic congestion,Driver,7.4
+INC02330,SH011869,Vehicle breakdown,Dispatcher,5.2
+INC02331,SH011870,Road closure / accident,Dispatcher,5.1
+INC02332,SH011871,Vehicle breakdown,Driver,3.9
+INC02333,SH011876,Road closure / accident,Driver,4.7
+INC02334,SH011879,Loading delay at depot,Dispatcher,5.2
+INC02335,SH011880,Traffic congestion,Dispatcher,5.3
+INC02336,SH011882,Road closure / accident,Dispatcher,2.5
+INC02337,SH011885,Vehicle breakdown,Dispatcher,6.2
+INC02338,SH011890,Traffic congestion,Dispatcher,5.0
+INC02339,SH011891,Bad weather,Driver,7.7
+INC02340,SH011892,Traffic congestion,Driver,2.5
+INC02341,SH011898,Vehicle breakdown,Driver,1.9
+INC02342,SH011905,Traffic congestion,Dispatcher,4.4
+INC02343,SH011907,Road closure / accident,Driver,0.5
+INC02344,SH011908,Bad weather,Driver,1.8
+INC02345,SH011910,Traffic congestion,Dispatcher,9.7
+INC02346,SH011911,Loading delay at depot,Customer,1.7
+INC02347,SH011914,Traffic congestion,Driver,5.7
+INC02348,SH011916,Customer unavailable,Customer,20.1
+INC02349,SH011919,Traffic congestion,Dispatcher,1.5
+INC02350,SH011920,Customer unavailable,Dispatcher,4.6
+INC02351,SH011925,Vehicle breakdown,Customer,5.0
+INC02352,SH011928,Road closure / accident,Dispatcher,7.3
+INC02353,SH011939,Traffic congestion,Driver,10.2
+INC02354,SH011941,Traffic congestion,Customer,3.3
+INC02355,SH011943,Customer unavailable,Dispatcher,7.2
+INC02356,SH011946,Bad weather,Driver,3.7
+INC02357,SH011949,Traffic congestion,Dispatcher,2.8
+INC02358,SH011953,Loading delay at depot,Driver,3.5
+INC02359,SH011955,Bad weather,Customer,1.8
+INC02360,SH900000,Loading delay at depot,Dispatcher,4.2
+INC02361,SH900001,Loading delay at depot,Dispatcher,5.9
+INC02362,SH900002,Vehicle breakdown,Dispatcher,4.0
+INC02363,SH900003,Vehicle breakdown,Dispatcher,1.9
+INC02364,SH900004,Customer unavailable,Dispatcher,5.2

@@ -1,0 +1,405 @@
+customer_id,customer_name,customer_type,town,signup_date
+C0001,Kilimani Electronics,Corporate,Nakuru,19/12/2020
+C0002,Coastal Hardware,SME,Eldoret,25/08/2024
+C0003,Samuel Otieno,Individual,Nakuru,04/03/2024
+C0004,Savannah Agencies,SME,Mombasa,22/01/2023
+C0005,Faith Otieno,Individual,Thika,07/06/2020
+C0006,Moses Mwangi,Individual,Meru,05/03/2020
+C0007,Harambee Pharma Ltd,SME,Nairobi,29/07/2021
+C0008,Mary Karanja,Individual,Thika,14/10/2020
+C0009,Jua Kali Foods Ltd,,Thika,19/04/2024
+C0010,Savannah Hardware,Corporate,Nairobi,10/01/2021
+C0011,Erick Karanja,Individual,Nairobi,30/05/2021
+C0012,Hassan Lokiru,Individual,Eldoret,15/11/2024
+C0013,Highland Traders,SME,Meru,02/02/2024
+C0014,Harambee Distributors,SME,Eldoret,03/02/2021
+C0015,Rift Pharma Ltd,SME,Nairobi,30/11/2021
+C0016,Samuel Ekai,Individual,nairobi,30/07/2022
+C0017,Coastal Traders,SME,Nairobi,27/04/2023
+C0018,Zawadi Retail Ltd,SME,Kisumu,04/09/2024
+C0019,Kilimani Pharma Ltd,SME,Mombasa,08/05/2024
+C0020,Baobab Traders,SME,Nairobi,18/11/2024
+C0021,Mary Mutua,Individual,Eldoret,15/03/2020
+C0022,Fredrick Ekai,Individual,Nairobi,07/03/2021
+C0023,Jua Kali Pharma Ltd,SME,Nairobi,24/10/2022
+C0024,Kilimani Distributors,SME,Nbi,30/03/2020
+C0025,Coastal Hardware,SME,Nairobi,10/10/2021
+C0026,Kevin Kiprop,Individual,Eldoret,07/10/2020
+C0027,Mary Ekai,Individual,Mombasa,29/08/2024
+C0028,Harambee Distributors,Corporate,Nairobi,25/04/2020
+C0029,Pwani Retail Ltd,Corporate,Nakuru,27/09/2020
+C0030,Coastal Agencies,SME,Eldoret,22/12/2020
+C0031,Rift Distributors,Corporate,Mombasa,28/09/2020
+C0032,Dennis Ekai,Individual,Nyeri,03/11/2022
+C0033,Umoja Supplies,SME,Nairobi,26/10/2021
+C0034,Pwani Traders,Corporate,Nyeri,23/07/2024
+C0035,Fredrick Kiprop,Individual,Nairobi,20/04/2021
+C0036,Coastal Foods Ltd,Corporate,Mombasa,07/09/2022
+C0037,Coastal Hardware,SME,Nairobi,19/04/2023
+C0038,Acacia Electronics,Corporate,Eldoret,16/02/2023
+C0039,Jua Kali Distributors,Corporate, Nairobi ,24/12/2023
+C0040,Tusker Enterprises,Corporate,Thika,03/01/2021
+C0041,Acacia Supplies,Corporate,mombasa,15/07/2022
+C0042,Rift Retail Ltd,Corporate,Nyeri,01/01/2024
+C0043,Mara Electronics,Corporate,Thika,24/04/2024
+C0044,Umoja Foods Ltd,SME,mombasa,01/02/2023
+C0045,Erick Hussein,Individual, Mombasa ,04/04/2023
+C0046,Savannah Agencies,SME,Nairobi,26/04/2024
+C0047,Baobab Electronics,SME,Nakuru,14/02/2023
+C0048,Kilimani Enterprises,SME,Machakos,27/09/2024
+C0049,Moses Mwangi,,Meru,20/08/2020
+C0050,John Kipchoge,Individual,Nairobi,26/09/2021
+C0051,Rift Traders,Corporate,Nairobi,23/07/2020
+C0052,Highland Distributors,Corporate,Mombasa,14/06/2020
+C0053,Acacia Traders,SME,Mombasa,11/05/2022
+C0054,Lakeside Enterprises,SME,Mombasa,16/02/2021
+C0055,Zawadi Pharma Ltd,SME,Mombasa,13/01/2022
+C0056,Harambee Agencies,SME,Kisumu,10/03/2022
+C0057,Coastal Enterprises,Corporate,Kisumu,07/02/2023
+C0058,Harambee Electronics,SME,Kisumu,21/09/2024
+C0059,Zawadi Foods Ltd,SME,Machakos,30/03/2024
+C0060,Baobab Retail Ltd,Corporate,Thika,21/11/2021
+C0061,Jane Wanjiku,Individual,Nairobi,17/08/2021
+C0062,Highland Hardware,Corporate,Meru,07/11/2023
+C0063,Hassan Odhiambo,Individual,Nairobi,13/08/2020
+C0064,Acacia Agencies,Corporate,Nairobi,13/09/2022
+C0065,Lucy Barasa,Individual,Nakuru,11/02/2022
+C0066,Paul Abdi,Individual,Thika,29/11/2020
+C0067,Jane Karanja,Individual,Nairobi,30/01/2023
+C0068,Samuel Hussein,Individual,Kitale,08/08/2021
+C0069,Collins Maina,Individual,Mombasa,04/12/2020
+C0070,Savannah Distributors,SME,Nbi,07/04/2023
+C0071,Esther Odhiambo,Individual,Nairobi,13/11/2020
+C0072,Lakeside Agencies,Corporate,Nairobi,12/05/2023
+C0073,Mara Supplies,SME,Garissa,22/10/2020
+C0074,Highland Hardware,SME,Mombasa,04/03/2022
+C0075,James Wanjiku,Individual,Nairobi,14/01/2024
+C0076,Savannah Retail Ltd,SME,Kisumu,21/02/2021
+C0077,Kilimani Foods Ltd,SME, Nairobi ,01/11/2023
+C0078,Acacia Foods Ltd,SME,Nairobi,10/08/2023
+C0079,Jua Kali Enterprises,SME,Malindi,05/07/2024
+C0080,Umoja Enterprises,Corporate,Nairobi,04/11/2020
+C0081,Zawadi Electronics,SME,Nairobi,29/07/2023
+C0082,Acacia Pharma Ltd,SME,Thika,05/09/2024
+C0083,Kilimani Hardware,SME,Nyeri,24/10/2023
+C0084,Pwani Electronics,SME,MOMBASA,08/12/2020
+C0085,Lakeside Foods Ltd,SME,Malindi,09/02/2024
+C0086,Baobab Supplies,SME,Nairobi,14/07/2020
+C0087,Mara Retail Ltd,SME,Nbi,10/12/2022
+C0088,Paul Mwangi,Individual,Garissa,27/06/2022
+C0089,Coastal Pharma Ltd,SME,Nairobi,27/08/2022
+C0090,Paul Cheruiyot,Individual,Mombasa,06/08/2022
+C0091,Mary Abdi,Individual,Eldoret,27/02/2020
+C0092,Zawadi Enterprises,SME,Nairobi,16/07/2022
+C0093,Mara Traders,SME,Mombasa,05/09/2024
+C0094,Zawadi Electronics,SME,Nairobi,07/03/2022
+C0095,Erick Mwangi,Individual,Thika,20/05/2021
+C0096,Paul Otieno,Individual,Nakuru,20/12/2024
+C0097,Peter Odhiambo,Individual,Nakuru,29/06/2020
+C0098,Acacia Traders,SME,Eldoret,06/06/2022
+C0099,Zawadi Enterprises,SME,Meru,24/07/2022
+C0100,Kilimani Retail Ltd,SME,Malindi,22/05/2022
+C0101,Mary Kiprop,Individual,Malindi,09/08/2024
+C0102,Savannah Traders,Corporate,Nakuru,08/02/2022
+C0103,Esther Mwangi,Individual,Nairobi,11/11/2024
+C0104,Isaac Kipchoge,Individual,Kisumu,01/05/2020
+C0105,Tusker Traders,Corporate,Mombasa,01/09/2023
+C0106,Harambee Pharma Ltd,SME,Nairobi,18/12/2022
+C0107,Coastal Distributors,Corporate,Machakos,14/03/2021
+C0108,Jane Kiprop,Individual,Thika,20/02/2021
+C0109,Baobab Agencies,Corporate,NAIROBI,06/08/2023
+C0110,Samuel Mutua,Individual,Eldoret,09/03/2023
+C0111,Mara Traders,Corporate,Nairobi,20/01/2023
+C0112,Daniel Mwangi,Individual,Kisumu,02/04/2020
+C0113,Hassan Ekai,Individual,Mombasa,27/12/2022
+C0114,Mara Traders,SME,Mombasa,26/11/2024
+C0115,John Abdi,Individual,Thika,01/02/2020
+C0116,Daniel Musyoka,Individual,Nairobi,05/05/2022
+C0117,James Kiprop,Individual,Kisumu,21/06/2022
+C0118,Coastal Enterprises,SME,Kitale,24/06/2024
+C0119,Acacia Foods Ltd,SME,Machakos,31/05/2021
+C0120,Baobab Hardware,Corporate,Mombassa,17/05/2022
+C0121,Baobab Distributors,SME,Nairobi,01/08/2023
+C0122,Kilimani Agencies,Corporate,Mombasa,20/04/2020
+C0123,Acacia Distributors,SME,Nairobi,01/01/2024
+C0124,Harambee Enterprises,SME,Nairobi,09/02/2024
+C0125,Umoja Pharma Ltd,SME,Nakuru,06/08/2023
+C0126,Highland Distributors,SME,nairobi,28/03/2023
+C0127,Erick Kiprop,Individual,Nairobi,26/09/2023
+C0128,Samuel Barasa,Individual,Nairobi,27/11/2023
+C0129,Baobab Traders,SME,Thika,06/07/2024
+C0130,Baobab Enterprises,SME,Kisumu,20/02/2022
+C0131,Esther Karanja,Individual,Nairobi,12/04/2022
+C0132,Mara Supplies,Corporate,Meru,10/03/2023
+C0133,Jua Kali Traders,Corporate,Mombasa,18/12/2020
+C0134,Lakeside Supplies,Corporate,Nairobi,11/04/2024
+C0135,James Barasa,Individual,Nairobi,07/11/2023
+C0136,Rift Traders,SME,Mombasa,25/02/2023
+C0137,Faith Njoroge,Individual,Mombasa,04/07/2021
+C0138,Grace Otieno,Individual,Nakuru,26/09/2021
+C0139,Mara Supplies,SME,Kitale,04/03/2022
+C0140,Fredrick Ochieng,Individual,Nairobi,24/04/2023
+C0141,Brian Odhiambo,Individual,Nairobi,20/11/2023
+C0142,Rift Retail Ltd,SME,Kisumu,11/05/2023
+C0143,Kilimani Retail Ltd,SME,Nairobi,24/08/2024
+C0144,Pwani Hardware,SME,Kisumu,19/10/2024
+C0145,Baobab Traders,Corporate,Nakuru,10/07/2023
+C0146,Lakeside Hardware,Corporate,Kisumu,07/11/2021
+C0147,Kevin Ochieng,Individual,Machakos,29/12/2022
+C0148,Coastal Supplies,SME,Nairobi,14/02/2022
+C0149,Harambee Foods Ltd,SME,Nairobi,22/02/2023
+C0150,Jane Ekai,Individual,Nairobi,22/01/2024
+C0151,Lakeside Distributors,SME,KISUMU,05/11/2021
+C0152,Samuel Barasa,Individual,Nairobi,12/07/2022
+C0153,Dennis Musyoka,Individual,Nairobi,24/03/2020
+C0154,Zawadi Pharma Ltd,SME,Nairobi,06/09/2023
+C0155,Harambee Electronics,SME,Nairobi,12/06/2022
+C0156,Peter Kipchoge,Individual,Mombasa,18/04/2022
+C0157,Erick Lokiru,Individual,NAIROBI,29/08/2022
+C0158,Joseph Kiprop,Individual,malindi,28/01/2021
+C0159,Acacia Foods Ltd,Corporate,Nairobi,27/12/2022
+C0160,John Ochieng,Individual,Meru,21/09/2023
+C0161,Lakeside Distributors,SME,Thika,30/09/2021
+C0162,Baobab Enterprises,Corporate,Nairobi,27/08/2020
+C0163,Jua Kali Agencies,SME,Mombasa,06/12/2021
+C0164,Grace Kamau,Individual,Mombasa,28/12/2020
+C0165,Umoja Traders,Corporate,Mombasa,13/11/2021
+C0166,Tusker Agencies,SME,Nairobi,17/02/2023
+C0167,Hassan Otieno,Individual,Nairobi,25/07/2020
+C0168,Pwani Supplies,,Meru,25/09/2023
+C0169,Jua Kali Foods Ltd,SME,Nairobi,13/02/2021
+C0170,Umoja Foods Ltd,SME,Kisumu,20/06/2024
+C0171,Lakeside Foods Ltd,SME,Nakuru,29/08/2023
+C0172,Grace Kiprop,Individual,Nakuru,12/05/2021
+C0173,John Ekai,Individual,Mombasa,24/10/2022
+C0174,Mara Retail Ltd,Corporate, Eldoret ,21/07/2020
+C0175,Samuel Mwangi,Individual,Nairobi,01/07/2020
+C0176,Mary Mwangi,Individual, Nairobi ,10/10/2024
+C0177,Pwani Pharma Ltd,SME,Nyeri,04/01/2024
+C0178,Peter Njoroge,Individual,Machakos,08/10/2020
+C0179,Tusker Retail Ltd,Corporate,Nairobi,30/05/2021
+C0180,John Cheruiyot,Individual,Thika,26/12/2020
+C0181,Daniel Otieno,Individual,Kisumu,22/12/2021
+C0182,Faith Otieno,Individual,Mombasa,15/06/2021
+C0183,Acacia Electronics,Corporate,Nakuru,21/08/2021
+C0184,Dennis Hussein,Individual,Nairobi,24/08/2022
+C0185,Highland Supplies,Corporate,Nairobi,11/12/2020
+C0186,Acacia Hardware,SME,Nakuru,30/05/2024
+C0187,Rift Hardware,Corporate,Nairobi,20/08/2023
+C0188,Hassan Abdi,Individual,Nakuru,19/10/2023
+C0189,Mara Pharma Ltd,Corporate, Eldoret ,05/11/2020
+C0190,David Wanjiku,Individual,Nairobi,16/07/2023
+C0191,Erick Kamau,,Nairobi,06/03/2024
+C0192,Coastal Retail Ltd,Corporate,Nairobi,15/11/2020
+C0193,Rift Distributors,Corporate,Mombasa,03/10/2023
+C0194,Highland Pharma Ltd,Corporate,Meru,14/10/2021
+C0195,Zawadi Hardware,SME,Nairobi,08/12/2023
+C0196,David Otieno,Individual,Mombasa,23/05/2022
+C0197,Savannah Retail Ltd,SME,Machakos,04/01/2024
+C0198,Joseph Odhiambo,Individual,Machakos,26/09/2020
+C0199,Umoja Hardware,Corporate,Mombasa,11/12/2021
+C0200,Esther Wanjiku,Individual,Nairobi,14/05/2021
+C0201,Collins Ochieng,Individual,Nairobi,29/03/2021
+C0202,David Hussein,Individual,Nakuru,16/07/2021
+C0203,Kevin Kipchoge,Individual,Nairobi,28/11/2021
+C0204,Mary Maina,Individual,Eldoret,20/08/2020
+C0205,Baobab Foods Ltd,Corporate,Nairobi,14/07/2023
+C0206,Tusker Retail Ltd,Corporate,Nairobi,01/10/2022
+C0207,Lakeside Foods Ltd,Corporate,Nairobi,22/02/2024
+C0208,Pwani Electronics,SME,Thika,10/07/2023
+C0209,Joseph Mutua,Individual,Nairobi,29/09/2020
+C0210,Harambee Retail Ltd,SME,Nairobi,07/05/2020
+C0211,Faith Otieno,Individual,Mombasa,10/02/2022
+C0212,Savannah Foods Ltd,Corporate,Nairobi,28/05/2022
+C0213,Moses Abdi,Individual,Nairobi,14/03/2021
+C0214,Coastal Enterprises,Corporate,Nairobi,28/11/2023
+C0215,Zawadi Traders,SME,nairobi,27/11/2022
+C0216,Mary Ekai,Individual,NAIROBI,27/09/2023
+C0217,Isaac Kipchoge,Individual,Nyeri,17/07/2020
+C0218,Mara Pharma Ltd,SME,nairobi,27/01/2024
+C0219,Baobab Supplies,Corporate,Mombasa,11/01/2021
+C0220,Highland Electronics,SME,Mombasa,29/03/2022
+C0221,Kilimani Supplies,Corporate,Nairobi,12/03/2022
+C0222,Fredrick Njoroge,Individual,Nairobi,06/02/2024
+C0223,Faith Ekai,Individual,Nairobi,20/05/2021
+C0224,Zawadi Electronics,Corporate,Nyeri,15/03/2021
+C0225,Kilimani Distributors,Corporate,Nairobi,11/09/2021
+C0226,Highland Enterprises,Corporate,Mombasa,20/10/2021
+C0227,Lucy Karanja,Individual,Kisumu,27/11/2020
+C0228,Jua Kali Hardware,SME,Kitale,17/11/2020
+C0229,Isaac Kipchoge,Individual,Nakuru,26/02/2021
+C0230,Coastal Retail Ltd,SME,Malindi,03/05/2022
+C0231,Rift Foods Ltd,SME,Nairobi,18/09/2021
+C0232,Jua Kali Foods Ltd,Corporate,Thika,16/12/2021
+C0233,Kevin Wafula,Individual,Nairobi,05/08/2023
+C0234,Zawadi Retail Ltd,SME,Mombasa,15/03/2021
+C0235,Coastal Supplies,SME,Nakuru,18/07/2024
+C0236,Mary Barasa,Individual,Kitale,03/10/2023
+C0237,Pwani Hardware,SME,Nairobi,14/11/2020
+C0238,Esther Wafula,Individual,Mombassa,26/07/2021
+C0239,Baobab Traders,Corporate,Machakos,30/11/2020
+C0240,Savannah Distributors,SME,Machakos,12/05/2021
+C0241,Coastal Foods Ltd,SME,Mombasa,29/10/2021
+C0242,Coastal Traders,SME,Nairobi,26/08/2020
+C0243,Kilimani Electronics,Corporate,Nairobi,27/01/2020
+C0244,Zawadi Agencies,Corporate,Nakuru,11/03/2022
+C0245,Umoja Foods Ltd,SME,Nairobi,03/07/2023
+C0246,Harambee Hardware,SME,Nairobi,06/07/2021
+C0247,Jua Kali Agencies,SME,Nairobi,19/04/2024
+C0248,Jua Kali Agencies,SME,Nairobi,04/11/2021
+C0249,Highland Pharma Ltd,SME,Mombasa,01/07/2024
+C0250,Acacia Retail Ltd,SME,Nakuru,06/03/2021
+C0251,Highland Enterprises,SME,Nairobi,11/09/2022
+C0252,Savannah Pharma Ltd,Corporate,Thika,24/10/2023
+C0253,Acacia Electronics,SME,Thika,17/04/2020
+C0254,Baobab Enterprises,SME,Meru,24/08/2024
+C0255,Rift Supplies,Corporate,Mombasa,28/10/2021
+C0256,Highland Agencies,SME,Mombasa,27/06/2022
+C0257,Highland Agencies,SME,Nairobi,20/02/2023
+C0258,Tusker Supplies,SME,Nairobi,19/03/2023
+C0259,Lakeside Supplies,SME,Thika,13/02/2020
+C0260,Lakeside Pharma Ltd,SME,Nakuru,01/05/2024
+C0261,Peter Kiprop,,Machakos,12/02/2023
+C0262,Savannah Electronics,SME,Meru,27/12/2024
+C0263,Erick Odhiambo,Individual,Nakuru,10/05/2022
+C0264,Mara Traders,SME,nairobi,24/01/2023
+C0265,Brian Wafula,Individual,Nairobi,15/03/2022
+C0266,Acacia Hardware,,Nairobi,11/06/2024
+C0267,Highland Distributors,SME,Nairobi,28/02/2024
+C0268,Baobab Distributors,SME,Nairobi,16/07/2024
+C0269,Zawadi Supplies,SME,Kisumu,09/07/2022
+C0270,Baobab Retail Ltd,SME,Nairobi,15/12/2023
+C0271,Peter Musyoka,Individual,Nairobi,16/10/2021
+C0272,Ali Wanjiku,Individual,Nakuru,21/04/2022
+C0273,Joseph Otieno,Individual,Kisumu,19/10/2023
+C0274,Savannah Enterprises,SME,Nairobi,28/05/2020
+C0275,Rift Electronics,SME,Mombasa,20/07/2023
+C0276,Samuel Maina,Individual,Mombasa,29/01/2020
+C0277,Pwani Enterprises,SME,Nyeri,25/11/2022
+C0278,Lucy Mwangi,Individual,Eldoret,20/05/2022
+C0279,Kilimani Distributors,SME,Nairobi,05/05/2022
+C0280,Mara Distributors,Corporate,Mombasa,21/06/2022
+C0281,Lakeside Foods Ltd,Corporate,Nairobi,16/06/2022
+C0282,Paul Ekai,Individual,Mombasa,13/01/2022
+C0283,Tusker Electronics,Corporate,Nakuru,03/04/2022
+C0284,Rift Electronics,SME,nairobi,02/11/2022
+C0285,Jua Kali Electronics,SME,Nairobi,25/10/2023
+C0286,Highland Electronics,Corporate,Eldoret,04/10/2022
+C0287,Acacia Traders,SME,Nakuru,18/03/2023
+C0288,Hassan Mwangi,Individual,Nairobi,06/03/2024
+C0289,Zawadi Agencies,Corporate,Kisumu,10/12/2024
+C0290,Samuel Hussein,Individual,Mombasa,17/07/2020
+C0291,Ali Kamau,Individual,machakos,25/07/2023
+C0292,Umoja Hardware,SME,Machakos,14/02/2021
+C0293,Tusker Pharma Ltd,Corporate,Nairobi,25/12/2020
+C0294,Coastal Retail Ltd,SME,Kisumu,18/12/2023
+C0295,Baobab Supplies,Corporate,Nairobi,05/05/2020
+C0296,Rift Distributors,SME,mombasa,27/03/2024
+C0297,Ali Njoroge,Individual,Nairobi,07/11/2023
+C0298,John Ekai,Individual,Nakuru,20/12/2024
+C0299,Moses Hussein,Individual,Nairobi,03/05/2023
+C0300,Baobab Foods Ltd,SME,Nairobi,12/05/2024
+C0301,Erick Wanjiku,Individual,Kisumu,04/08/2020
+C0302,Esther Kipchoge,Individual,Machakos,12/06/2024
+C0303,Umoja Enterprises,SME,Nakuru,19/10/2020
+C0304,Rift Foods Ltd,SME,Mombasa,27/07/2021
+C0305,Savannah Foods Ltd,Corporate,mombasa,21/08/2020
+C0306,Savannah Distributors,Corporate,Mombasa,03/01/2022
+C0307,Jua Kali Electronics,SME,Nairobi,28/09/2023
+C0308,Coastal Supplies,Corporate,Nyeri,04/05/2021
+C0309,Kilimani Hardware,Corporate,Mombasa,09/02/2024
+C0310,Erick Mwangi,Individual,Nairobi,11/01/2023
+C0311,Hassan Wanjiku,Individual,Nairobi,21/02/2023
+C0312,Mara Hardware,SME,Kitale,09/09/2024
+C0313,Collins Njoroge,Individual,Machakos,27/02/2022
+C0314,Isaac Mutua,Individual,Nakuru,20/09/2021
+C0315,Savannah Enterprises,Corporate,Malindi,20/12/2024
+C0316,Mara Distributors,SME,Nyeri,13/10/2022
+C0317,Harambee Foods Ltd,SME,Thika,26/01/2023
+C0318,Mara Hardware,Corporate,NAIROBI,24/06/2021
+C0319,Dennis Ekai,Individual,Thika,28/01/2021
+C0320,Tusker Agencies,SME,Nairobi,05/11/2020
+C0321,Acacia Retail Ltd,SME,Garissa,11/02/2021
+C0322,Pwani Distributors,Corporate,Mombasa,22/12/2020
+C0323,Lakeside Distributors,Corporate,Nairobi,24/09/2023
+C0324,Paul Njoroge,Individual,Nairobi,15/04/2020
+C0325,Savannah Electronics,Corporate,Mombasa,22/02/2023
+C0326,Rift Hardware,SME,NAIROBI,28/09/2024
+C0327,Savannah Foods Ltd,SME,Nakuru,29/10/2023
+C0328,Lakeside Retail Ltd,SME,Machakos,05/01/2022
+C0329,Lakeside Enterprises,SME,Eldoret,18/04/2020
+C0330,Coastal Retail Ltd,SME,Nairobi,02/03/2024
+C0331,Highland Retail Ltd,Corporate,Eldoret,06/01/2020
+C0332,Umoja Enterprises,SME,Nairobi,28/05/2023
+C0333,Moses Mwangi,Individual,Nyeri,09/05/2023
+C0334,Highland Supplies,SME,Nairobi,16/12/2020
+C0335,Mara Electronics,SME,Machakos,12/09/2023
+C0336,John Musyoka,Individual,nakuru,16/11/2020
+C0337,Esther Cheruiyot,Individual,Nairobi,15/02/2021
+C0338,Mara Supplies,Corporate,Nairobi,21/01/2024
+C0339,Highland Retail Ltd,SME,NAIROBI,21/11/2024
+C0340,Zawadi Distributors,SME,Nairobi,28/04/2021
+C0341,Mara Distributors,SME,Nairobi,08/08/2024
+C0342,Esther Otieno,Individual,Mombasa,24/07/2024
+C0343,Highland Supplies,SME,Thika,05/11/2023
+C0344,Joseph Barasa,Individual,Kitale,12/09/2020
+C0345,James Kiprop,Individual,Mombasa,30/06/2021
+C0346,Harambee Pharma Ltd,SME,NAIROBI,21/05/2023
+C0347,Peter Musyoka,Individual,meru,28/12/2024
+C0348,Zawadi Enterprises,SME,Mombasa,26/01/2024
+C0349,Kevin Abdi,Individual, Meru ,05/02/2022
+C0350,Jua Kali Supplies,SME,thika,05/03/2021
+C0351,Umoja Electronics,SME,thika,18/10/2024
+C0352,Mara Hardware,SME,Nairobi,19/05/2021
+C0353,Umoja Foods Ltd,Corporate,NAKURU,16/09/2021
+C0354,Highland Enterprises,SME,Malindi,26/10/2024
+C0355,Esther Njoroge,Individual,Mombasa,22/10/2022
+C0356,Umoja Electronics,SME,Nairobi,27/04/2021
+C0357,Pwani Agencies,Corporate,Eldoret,10/01/2020
+C0358,Acacia Traders,SME,Nairobi,23/02/2022
+C0359,Harambee Agencies,Corporate,Mombasa,04/12/2024
+C0360,Savannah Foods Ltd,Corporate,Nairobi,28/02/2022
+C0361,Isaac Ochieng,Individual,Mombasa,30/06/2023
+C0362,Savannah Foods Ltd,SME,Mombasa,06/04/2021
+C0363,Jua Kali Foods Ltd,SME,Nairobi,16/11/2023
+C0364,Umoja Distributors,SME,Nairobi,16/11/2023
+C0365,Kilimani Electronics,Corporate,Mombasa,15/01/2023
+C0366,Baobab Enterprises,SME,NAIROBI,09/11/2023
+C0367,Daniel Ochieng,Individual,Nakuru,22/11/2022
+C0368,Tusker Traders,SME,Mombasa,21/11/2021
+C0369,Dennis Cheruiyot,Individual,Nakuru,08/09/2023
+C0370,Lakeside Distributors,SME,Nairobi,04/03/2024
+C0371,Harambee Traders,SME,Thika,14/03/2024
+C0372,Hassan Musyoka,Individual,Nairobi,23/01/2021
+C0373,Grace Mwangi,Individual,Mombasa,19/05/2023
+C0374,Ali Njoroge,Individual,Nairobi,08/01/2020
+C0375,Mary Ochieng,Individual,Nairobi,09/11/2022
+C0376,Brian Kipchoge,Individual,Nairobi,08/11/2022
+C0377,Joseph Barasa,Individual,Mombasa,25/10/2021
+C0378,Jua Kali Agencies,Corporate,Nairobi,19/12/2024
+C0379,Hassan Karanja,Individual,Mombasa,30/05/2024
+C0380,Pwani Enterprises,SME,Eldoret,11/03/2020
+C0381,Lakeside Pharma Ltd,SME,Mombasa,16/01/2021
+C0382,Isaac Hussein,Individual,Mombasa,14/01/2021
+C0383,Peter Musyoka,Individual,Mombasa,26/06/2024
+C0384,Collins Cheruiyot,Individual,MOMBASA,05/08/2022
+C0385,Baobab Agencies,SME,Nairobi,23/08/2023
+C0386,Dennis Njoroge,Individual,Garissa,18/01/2024
+C0387,John Maina,Individual,Nakuru,01/11/2023
+C0388,Zawadi Hardware,SME,Nakuru,11/06/2020
+C0389,Acacia Traders,Corporate,MOMBASA,13/09/2020
+C0390,Zawadi Enterprises,Corporate,Mombasa,22/12/2021
+C0391,Daniel Ekai,,Eldoret,09/09/2021
+C0392,Tusker Foods Ltd,SME,Machakos,25/09/2023
+C0393,Daniel Cheruiyot,Individual,Thika,12/10/2020
+C0394,Coastal Retail Ltd,SME,nairobi,09/11/2021
+C0395,Mary Maina,Individual,Nairobi,07/03/2021
+C0396,Mara Agencies,SME, Nairobi ,10/12/2020
+C0397,Moses Barasa,Individual,Nairobi,11/11/2020
+C0398,Pwani Agencies,Corporate,Nairobi,22/12/2020
+C0399,Tusker Foods Ltd,SME,Kisumu,26/10/2022
+C0400,Hassan Mutua,Individual,Thika,18/01/2022
+C0210,Harambee Retail Ltd,SME,Nairobi,07/05/2020
+C0281,Lakeside Foods Ltd,Corporate,Nairobi,16/06/2022
+C0034,Pwani Traders,Corporate,Nyeri,23/07/2024
+C0211,Faith Otieno,Individual,Mombasa,10/02/2022
